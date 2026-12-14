@@ -1,4 +1,4 @@
-﻿/* main.js – RISTA Internship Journal (Dark Edition) */
+/* main.js – RISTA Internship Journal (Dark Edition) */
 
 document.addEventListener("DOMContentLoaded", () => {
   initNav();

@@ -1,4 +1,4 @@
-﻿# RISTA — Internship Journal Blog
+# RISTA — Internship Journal Blog
 
 A personal **Internship Journey** website documenting my internship at **Interlace Studies Bali** from **03 August 2026** to **31 December 2026**.
 
