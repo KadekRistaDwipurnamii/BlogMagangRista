@@ -1,0 +1,78 @@
+﻿{% extends "base.html" %}
+
+{% block title %}{{ month_name }} 2026 — RISTA Journal{% endblock %}
+{% block meta_desc %}{{ month_name }} 2026 internship journal entries by Kadek Rista Dwi Purnami.{% endblock %}
+
+{% block content %}
+<div class="container-sm">
+
+  <!-- Breadcrumb -->
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a>
+    <span class="sep">/</span>
+    <span class="current">{{ month_name }} {{ data.year }}</span>
+  </nav>
+
+  <!-- Page Header -->
+  <div class="page-header fade-up">
+    <p style="font-size:.8125rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:.75rem;">
+      <i data-lucide="calendar" style="width:13px;height:13px;display:inline;vertical-align:middle;margin-right:4px;"></i>
+      Monthly Overview
+    </p>
+    <h1 class="page-title">{{ month_name }} {{ data.year }}</h1>
+    <p class="page-subtitle">Internship at Interlace Studies Bali</p>
+
+    {% if entry_count > 0 %}
+    <div class="month-stats">
+      <div class="stat-item">
+        <div class="stat-value">{{ data.weeks | length }}</div>
+        <div class="stat-label">Weeks</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value">{{ entry_count }}</div>
+        <div class="stat-label">Journal Entries</div>
+      </div>
+    </div>
+    {% endif %}
+  </div>
+
+  <!-- Weeks List or Empty -->
+  {% if data.weeks %}
+  <div class="weeks-list">
+    {% for week in data.weeks %}
+    <a href="/journal/{{ month_key }}/week-{{ week.week }}" class="week-card fade-up fade-up-delay-{{ loop.index }}">
+      <div class="week-card-left">
+        <p class="week-card-label">Week {{ week.week }}</p>
+        <h2 class="week-card-title">{{ week.label }}</h2>
+        <p class="week-card-range">{{ format_date_range(week.start_date, week.end_date) }}</p>
+        <p class="week-card-entries">
+          {{ week.entries | length }} entr{{ "y" if week.entries | length == 1 else "ies" }}
+        </p>
+      </div>
+      <div class="week-card-arrow">
+        <i data-lucide="arrow-right" style="width:16px;height:16px;"></i>
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+
+  {% else %}
+  <!-- Empty state for months with no data yet -->
+  <div class="empty-state fade-up">
+    <div class="empty-state-icon">
+      <i data-lucide="clock" style="width:28px;height:28px;"></i>
+    </div>
+    <h2 class="empty-state-title">Coming Soon</h2>
+    <p class="empty-state-text">
+      Journal entries for {{ month_name }} 2026 will appear here as the internship progresses.
+      Check back later!
+    </p>
+    <a href="/" class="btn btn-outline" style="margin-top:2rem;">
+      <i data-lucide="arrow-left" style="width:16px;height:16px;"></i>
+      Back to Home
+    </a>
+  </div>
+  {% endif %}
+
+</div><!-- /.container-sm -->
+{% endblock %}

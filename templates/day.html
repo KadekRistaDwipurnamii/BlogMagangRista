@@ -1,0 +1,297 @@
+{% extends "base.html" %}
+
+{% block title %}{{ formatted_date }} – {{ entry.title }} — RISTA Journal{% endblock %}
+{% block meta_desc %}{{ entry.title }} – {{ entry.summary[:120] if entry.summary else "Internship journal entry." }}{% endblock %}
+
+{% block content %}
+<div class="container-day">
+
+  <!-- Breadcrumb -->
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a>
+    <span class="sep">/</span>
+    <a href="/journal/{{ month_key }}">{{ month_name }} {{ data.year }}</a>
+    <span class="sep">/</span>
+    {% if current_week %}
+    <a href="/journal/{{ month_key }}/week-{{ current_week.week }}">Week {{ current_week.week }}</a>
+    <span class="sep">/</span>
+    {% endif %}
+    <span class="current">{{ formatted_date }}</span>
+  </nav>
+
+  <!-- ===== DAY HERO CARD ===== -->
+  <header class="day-hero-card fade-up">
+    <div class="day-hero-top">
+      <div class="day-meta">
+        <span class="day-index-pill">Day #{{ day_number }} / {{ total_days }}</span>
+        <span class="entry-date-badge">{{ entry.day }}, {{ formatted_date }}</span>
+        {% if entry.category %}
+        <span class="day-category-pill">{{ entry.category }}</span>
+        {% endif %}
+        {% if entry.type == 'dayoff' %}
+        <span class="entry-type-badge badge-dayoff">Day Off</span>
+        {% else %}
+        <span class="entry-type-badge badge-work">Work Day</span>
+        {% endif %}
+      </div>
+    </div>
+
+    <h1 class="day-title">{{ entry.title }}</h1>
+
+    <div class="day-hero-footer">
+      <div class="day-hero-info">
+        {% if entry.location %}
+        <span class="day-info-chip">
+          <i data-lucide="map-pin" style="width:14px;height:14px;color:var(--cyan);"></i>
+          {{ entry.location }}
+        </span>
+        {% endif %}
+        {% if current_week %}
+        <span class="day-info-chip">
+          <i data-lucide="calendar-days" style="width:14px;height:14px;color:var(--accent-hover);"></i>
+          {{ month_name }} &middot; Week {{ current_week.week }}
+        </span>
+        {% endif %}
+      </div>
+
+      <!-- Internship Journey Progress -->
+      <div class="day-progress-wrap" title="Posisi hari ini dalam keseluruhan jurnal magang">
+        <div class="day-progress-labels">
+          <span>Journey Progress</span>
+          <strong>{{ journey_percent }}%</strong>
+        </div>
+        <div class="day-progress-track">
+          <div class="day-progress-fill" style="width: {{ journey_percent }}%;"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Day Off Banner -->
+  {% if entry.type == 'dayoff' %}
+  <div class="dayoff-banner fade-up">
+    <div class="dayoff-icon">🌿</div>
+    <div>
+      <p class="dayoff-text-title">Day Off / Izin Kegiatan</p>
+      <p class="dayoff-text-sub">Tidak ada aktivitas kerja reguler pada hari ini.</p>
+    </div>
+  </div>
+  {% endif %}
+
+  <!-- ===== OVERVIEW CARD ===== -->
+  {% if entry.summary %}
+  <section class="day-overview-card fade-up">
+    <p class="day-section-label">
+      <i data-lucide="file-text" style="width:14px;height:14px;"></i>
+      Daily Overview
+    </p>
+    <p class="day-overview-text">{{ entry.summary }}</p>
+  </section>
+  {% endif %}
+
+  <!-- ===== KEY ACTIVITIES CHECKLIST ===== -->
+  {% if entry.activities %}
+  <section class="day-section fade-up">
+    <p class="day-section-label">
+      <i data-lucide="list-checks" style="width:14px;height:14px;"></i>
+      Key Activities &amp; Breakdown
+    </p>
+    <div class="activities-grid">
+      {% for act in entry.activities %}
+      <div class="activity-card">
+        <span class="activity-check" aria-hidden="true">
+          <i data-lucide="check" style="width:13px;height:13px;"></i>
+        </span>
+        <p class="activity-text">{{ act }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <!-- ===== OUTPUT & TOOLS (2-COLUMN BENTO) ===== -->
+  {% if entry.output or entry.tools %}
+  <div class="day-two-col fade-up">
+    {% if entry.output %}
+    <section class="day-bento-card accent-emerald">
+      <div class="day-bento-head">
+        <div class="day-bento-icon emerald">
+          <i data-lucide="package-check" style="width:18px;height:18px;"></i>
+        </div>
+        <p class="day-section-label" style="margin-bottom:0;">Deliverable &amp; Output</p>
+      </div>
+      <p class="day-section-content">{{ entry.output }}</p>
+    </section>
+    {% endif %}
+
+    {% if entry.tools %}
+    <section class="day-bento-card accent-indigo">
+      <div class="day-bento-head">
+        <div class="day-bento-icon indigo">
+          <i data-lucide="wrench" style="width:18px;height:18px;"></i>
+        </div>
+        <p class="day-section-label" style="margin-bottom:0;">Tools &amp; Focus Areas</p>
+      </div>
+      <div class="tools-list">
+        {% for tool in entry.tools %}
+        <span class="tool-tag">{{ tool }}</span>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+  </div>
+  {% endif %}
+
+  <!-- ===== LEARNING & REFLECTION (2-COLUMN BENTO) ===== -->
+  {% if entry.learning or entry.reflection %}
+  <div class="day-two-col fade-up">
+    {% if entry.learning %}
+    <section class="day-bento-card accent-cyan">
+      <div class="day-bento-head">
+        <div class="day-bento-icon cyan">
+          <i data-lucide="lightbulb" style="width:18px;height:18px;"></i>
+        </div>
+        <p class="day-section-label" style="margin-bottom:0;">What I Learned</p>
+      </div>
+      <p class="day-section-content">{{ entry.learning }}</p>
+    </section>
+    {% endif %}
+
+    {% if entry.reflection %}
+    <section class="day-bento-card reflection-card accent-pink">
+      <div class="day-bento-head">
+        <div class="day-bento-icon pink">
+          <i data-lucide="sparkles" style="width:18px;height:18px;"></i>
+        </div>
+        <p class="day-section-label" style="margin-bottom:0;">Personal Reflection</p>
+      </div>
+      <blockquote class="reflection-quote">“{{ entry.reflection }}”</blockquote>
+    </section>
+    {% endif %}
+  </div>
+  {% endif %}
+
+  <!-- ===== DOCUMENTATION / IMAGES ===== -->
+  {% if entry.images %}
+  <section class="day-section fade-up">
+    <p class="day-section-label">
+      <i data-lucide="camera" style="width:14px;height:14px;"></i>
+      Related Documentation
+    </p>
+    <div class="images-grid">
+      {% for img in entry.images %}
+      <div
+        class="image-item gallery-card"
+        data-src="{{ img }}"
+        data-title="{{ entry.title }} ({{ formatted_date }})"
+        data-caption="{{ entry.summary }}"
+        tabindex="0"
+        role="button"
+        aria-label="Perbesar dokumentasi {{ entry.title }}"
+      >
+        <img src="{{ img }}" alt="Documentation – {{ entry.title }}" loading="lazy">
+        <div class="gallery-zoom-hint" aria-hidden="true">
+          <i data-lucide="maximize-2" style="width:15px;height:15px;"></i>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <!-- ===== QUICK WEEK SWITCHER ===== -->
+  {% if current_week and current_week.entries %}
+  <section class="week-switcher fade-up">
+    <div class="week-switcher-head">
+      <span class="week-switcher-label">
+        <i data-lucide="calendar-range" style="width:14px;height:14px;color:var(--cyan);"></i>
+        Other Days in {{ month_name }} &middot; Week {{ current_week.week }}
+      </span>
+      <a href="/journal/{{ month_key }}/week-{{ current_week.week }}" class="week-switcher-all">
+        View Full Week Timeline &rarr;
+      </a>
+    </div>
+    <div class="week-switcher-pills">
+      {% for we in current_week.entries %}
+      {% set we_slug = we.slug or we.date %}
+      {% set is_active = (we_slug == (entry.slug or entry.date)) %}
+      <a
+        href="/journal/{{ month_key }}/{{ we_slug }}"
+        class="week-pill {% if is_active %}active{% endif %} {% if we.type == 'dayoff' %}is-dayoff{% endif %}"
+        title="{{ we.title }}"
+      >
+        <span class="week-pill-day">{{ we.day[:3] }}</span>
+        <span class="week-pill-date">{{ we.date[8:10] }}{% if we.slug and we.slug != we.date %} (2){% endif %}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <!-- ===== RICH PREV / NEXT DAY NAVIGATION CARDS ===== -->
+  <nav class="day-nav-cards fade-up" aria-label="Day navigation">
+    {% if prev_entry %}
+    <a href="/journal/{{ prev_entry.month_key }}/{{ prev_entry.slug or prev_entry.date }}" class="day-nav-card prev" id="prev-day-btn">
+      <span class="day-nav-dir">
+        <i data-lucide="arrow-left" style="width:15px;height:15px;"></i>
+        Previous Entry &middot; {{ prev_entry.date }}
+      </span>
+      <span class="day-nav-card-title">{{ prev_entry.title }}</span>
+    </a>
+    {% else %}
+    <div class="day-nav-card disabled">
+      <span class="day-nav-dir">
+        <i data-lucide="arrow-left" style="width:15px;height:15px;"></i>
+        Start of Journey
+      </span>
+      <span class="day-nav-card-title">First Internship Entry</span>
+    </div>
+    {% endif %}
+
+    {% if next_entry %}
+    <a href="/journal/{{ next_entry.month_key }}/{{ next_entry.slug or next_entry.date }}" class="day-nav-card next" id="next-day-btn">
+      <span class="day-nav-dir">
+        Next Entry &middot; {{ next_entry.date }}
+        <i data-lucide="arrow-right" style="width:15px;height:15px;"></i>
+      </span>
+      <span class="day-nav-card-title">{{ next_entry.title }}</span>
+    </a>
+    {% else %}
+    <div class="day-nav-card next disabled">
+      <span class="day-nav-dir">
+        Latest Entry
+        <i data-lucide="arrow-right" style="width:15px;height:15px;"></i>
+      </span>
+      <span class="day-nav-card-title">More coming soon...</span>
+    </div>
+    {% endif %}
+  </nav>
+
+</div><!-- /.container-day -->
+
+{% if entry.images %}
+<!-- Lightbox Modal for Day Documentation -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+  <button class="lightbox-close" id="lightbox-close" aria-label="Close preview" type="button">
+    <i data-lucide="x" style="width:20px;height:20px;"></i>
+  </button>
+  <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous photo" type="button">
+    <i data-lucide="chevron-left" style="width:22px;height:22px;"></i>
+  </button>
+  <button class="lightbox-next" id="lightbox-next" aria-label="Next photo" type="button">
+    <i data-lucide="chevron-right" style="width:22px;height:22px;"></i>
+  </button>
+  <div class="lightbox-inner">
+    <div class="lightbox-img-wrap">
+      <img id="lightbox-img" src="" alt="">
+    </div>
+    <div class="lightbox-meta">
+      <h3 class="lightbox-title" id="lightbox-title"></h3>
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+      <p class="lightbox-counter" id="lightbox-counter"></p>
+    </div>
+  </div>
+</div>
+{% endif %}
+
+{% endblock %}

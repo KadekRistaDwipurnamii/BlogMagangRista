@@ -1,0 +1,253 @@
+{
+  "month": "December",
+  "year": 2026,
+  "weeks": [
+    {
+      "week": 1,
+      "label": "Week 1",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-04",
+      "entries": [
+        {
+          "no": 9,
+          "date": "2026-12-01",
+          "day": "Tuesday",
+          "type": "work",
+          "title": "Input Sampel Soal ke dalam ExamGates",
+          "summary": "Memasukkan beberapa contoh soal UTBK/SNBT dan soal tingkat SMA/TKA yang telah dipilih ke dalam sistem ExamGates. Proses ini dilakukan untuk menyediakan data sampel yang dapat digunakan dalam pengujian fitur kuis.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Memasukkan beberapa contoh soal UTBK/SNBT dan soal tingkat SMA/TKA yang telah dipilih ke dalam sistem ExamGates.",
+            "Proses ini dilakukan untuk menyediakan data sampel yang dapat digunakan dalam pengujian fitur kuis."
+          ],
+          "tools": [
+            "ExamGates",
+            "Bank Soal UTBK/SNBT",
+            "QA Testing"
+          ],
+          "output": "Sampel soal UTBK/SNBT dan SMA/TKA yang berhasil dimasukkan ke sistem ExamGates untuk data uji.",
+          "learning": "Belajar memvalidasi alur fungsional fitur ujian/kuis dari sudut pandang pengguna akhir sekaligus memastikan kualitas data soal.",
+          "reflection": "Mengecek kesiapan fitur satu per satu menjelang production membuat saya makin menghargai detail kecil yang menentukan kenyamanan pengguna.",
+          "images": [],
+          "slug": "2026-12-01",
+          "category": "ExamGates & QA Testing"
+        },
+        {
+          "no": 8,
+          "date": "2026-12-02",
+          "day": "Wednesday",
+          "type": "work",
+          "title": "Pengujian Fitur Kuis ExamGates Menggunakan Sampel Soal",
+          "summary": "Melanjutkan proses input dan pengujian contoh soal pada ExamGates. Menggunakan soal-soal yang telah dikumpulkan sebagai data uji untuk memeriksa alur penggunaan fitur kuis dan memastikan soal dapat digunakan sesuai kebutuhan pengujian sistem.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan proses input dan pengujian contoh soal pada ExamGates.",
+            "Menggunakan soal-soal yang telah dikumpulkan sebagai data uji untuk memeriksa alur penggunaan fitur kuis dan memastikan soal dapat digunakan sesuai kebutuhan pengujian sistem."
+          ],
+          "tools": [
+            "ExamGates",
+            "Bank Soal UTBK/SNBT",
+            "QA Testing"
+          ],
+          "output": "Hasil pengujian alur fitur kuis ExamGates menggunakan data sampel soal serta pembaruan stabilitas Scraper Tools.",
+          "learning": "Belajar memvalidasi alur fungsional fitur ujian/kuis dari sudut pandang pengguna akhir sekaligus memastikan kualitas data soal.",
+          "reflection": "Menyaksikan fitur EduGates dan CBT diuji bersama tim developer menjelang production menjadi penutup fase yang sangat berkesan dalam perjalanan magang ini.",
+          "images": [],
+          "slug": "2026-12-02",
+          "category": "ExamGates & QA Testing"
+        },
+        {
+          "no": 7,
+          "date": "2026-12-03",
+          "day": "Thursday",
+          "type": "work",
+          "title": "University Scraping dan Evaluasi Scraper Tools",
+          "summary": "Melanjutkan pengumpulan data perguruan tinggi serta melakukan pengecekan terhadap performa dan alur kerja Scraper Tools. Mengidentifikasi bagian yang masih perlu diperbaiki agar proses scraping dapat berjalan lebih efektif dan konsisten.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan pengumpulan data perguruan tinggi serta melakukan pengecekan terhadap performa dan alur kerja Scraper Tools.",
+            "Mengidentifikasi bagian yang masih perlu diperbaiki agar proses scraping dapat berjalan lebih efektif dan konsisten."
+          ],
+          "tools": [
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset"
+          ],
+          "output": "Progres dataset terstruktur dan hasil pengecekan kualitas untuk tahapan University Scraping dan Evaluasi Scraper Tools.",
+          "learning": "Mengasah ketelitian eksplorasi struktur DOM website pendidikan yang beragam dan menjaga konsistensi validasi hasil scraping.",
+          "reflection": "Proses pengumpulan dan perapian data ini mengajarkan saya pentingnya konsistensi skema dan disiplin dokumentasi hasil ekstraksi.",
+          "images": [],
+          "slug": "2026-12-03",
+          "category": "Data Scraping & Validation"
+        },
+        {
+          "no": 6,
+          "date": "2026-12-04",
+          "day": "Friday",
+          "type": "work",
+          "title": "Pengujian Sistem ExamGates dan Perbaikan Scraper Tools",
+          "summary": "Melanjutkan pengujian fitur ExamGates menggunakan beberapa sampel soal yang telah dipilih dan dimasukkan ke dalam sistem. Secara bersamaan, tetap melakukan pemeriksaan serta perbaikan terhadap kekurangan pada Scraper Tools.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan pengujian fitur ExamGates menggunakan beberapa sampel soal yang telah dipilih dan dimasukkan ke dalam sistem.",
+            "Tetap melakukan pemeriksaan serta perbaikan terhadap kekurangan pada Scraper Tools."
+          ],
+          "tools": [
+            "ExamGates",
+            "Bank Soal UTBK/SNBT",
+            "QA Testing",
+            "Python",
+            "Scraper Tools"
+          ],
+          "output": "Hasil pengujian alur fitur kuis ExamGates menggunakan data sampel soal serta pembaruan stabilitas Scraper Tools.",
+          "learning": "Belajar memvalidasi alur fungsional fitur ujian/kuis dari sudut pandang pengguna akhir sekaligus memastikan kualitas data soal.",
+          "reflection": "Terlibat langsung dalam persiapan soal dan pengujian ExamGates memberi pengalaman baru melihat produk dari kacamata pengguna dan QA tester.",
+          "images": [],
+          "slug": "2026-12-04",
+          "category": "ExamGates & QA Testing"
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "label": "Week 2",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-11",
+      "entries": [
+        {
+          "no": 5,
+          "date": "2026-12-07",
+          "day": "Monday",
+          "type": "work",
+          "title": "Evaluasi Proses Scraping dan Pengujian ExamGates",
+          "summary": "Melanjutkan aktivitas scraping data perguruan tinggi dan evaluasi alur kerja Scraper Tools. Selain itu, melanjutkan pengumpulan, seleksi, serta penggunaan contoh soal UTBK/SNBT dan soal tingkat SMA/TKA sebagai data sampel untuk pengujian fitur kuis ExamGates.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan aktivitas scraping data perguruan tinggi dan evaluasi alur kerja Scraper Tools.",
+            "Melanjutkan pengumpulan, seleksi, serta penggunaan contoh soal UTBK/SNBT dan soal tingkat SMA/TKA sebagai data sampel untuk pengujian fitur kuis ExamGates."
+          ],
+          "tools": [
+            "ExamGates",
+            "Bank Soal UTBK/SNBT",
+            "QA Testing",
+            "Python",
+            "Scraper Tools"
+          ],
+          "output": "Hasil pengujian alur fitur kuis ExamGates menggunakan data sampel soal serta pembaruan stabilitas Scraper Tools.",
+          "learning": "Belajar memvalidasi alur fungsional fitur ujian/kuis dari sudut pandang pengguna akhir sekaligus memastikan kualitas data soal.",
+          "reflection": "Mengecek kesiapan fitur satu per satu menjelang production membuat saya makin menghargai detail kecil yang menentukan kenyamanan pengguna.",
+          "images": [],
+          "slug": "2026-12-07",
+          "category": "ExamGates & QA Testing"
+        },
+        {
+          "no": 4,
+          "date": "2026-12-08",
+          "day": "Tuesday",
+          "type": "work",
+          "title": "Penyusunan Butir Soal dan Pengumpulan Data Perguruan Tinggi",
+          "summary": "Melanjutkan proses scraping data perguruan tinggi. Selain itu, mulai berfokus pada penyusunan butir soal berdasarkan contoh soal UTBK/SNBT dan materi tingkat SMA yang telah dikumpulkan untuk kebutuhan pengujian fitur CBT EduGates.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan proses scraping data perguruan tinggi.",
+            "Mulai berfokus pada penyusunan butir soal berdasarkan contoh soal UTBK/SNBT dan materi tingkat SMA yang telah dikumpulkan untuk kebutuhan pengujian fitur CBT EduGates."
+          ],
+          "tools": [
+            "EduGates CBT",
+            "Bank Soal UTBK/SNBT",
+            "ExamGates",
+            "QA Testing"
+          ],
+          "output": "Kumpulan butir soal hasil penyusunan dari referensi UTBK/SNBT & SMA serta tambahan data scraping kampus.",
+          "learning": "Belajar memvalidasi alur fungsional fitur ujian/kuis dari sudut pandang pengguna akhir sekaligus memastikan kualitas data soal.",
+          "reflection": "Menyaksikan fitur EduGates dan CBT diuji bersama tim developer menjelang production menjadi penutup fase yang sangat berkesan dalam perjalanan magang ini.",
+          "images": [],
+          "slug": "2026-12-08",
+          "category": "ExamGates & QA Testing"
+        },
+        {
+          "no": 3,
+          "date": "2026-12-09",
+          "day": "Wednesday",
+          "type": "work",
+          "title": "Penyusunan Paket Soal dan Persiapan Testing CBT EduGates",
+          "summary": "Melanjutkan penyusunan butir soal serta mengelompokkan dan menyusun soal menjadi beberapa paket untuk kebutuhan pengujian fitur Computer Based Test (CBT) EduGates. Melakukan pengecekan terhadap kebutuhan dan kelengkapan data yang diperlukan sebelum proses testing.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan penyusunan butir soal serta mengelompokkan dan menyusun soal menjadi beberapa paket untuk kebutuhan pengujian fitur Computer Based Test (CBT) EduGates.",
+            "Melakukan pengecekan terhadap kebutuhan dan kelengkapan data yang diperlukan sebelum proses testing."
+          ],
+          "tools": [
+            "EduGates CBT",
+            "ExamGates",
+            "Bank Soal UTBK/SNBT",
+            "QA Testing"
+          ],
+          "output": "Beberapa paket soal terstruktur dan terverifikasi yang siap digunakan untuk testing fitur CBT EduGates.",
+          "learning": "Belajar memvalidasi alur fungsional fitur ujian/kuis dari sudut pandang pengguna akhir sekaligus memastikan kualitas data soal.",
+          "reflection": "Terlibat langsung dalam persiapan soal dan pengujian ExamGates memberi pengalaman baru melihat produk dari kacamata pengguna dan QA tester.",
+          "images": [],
+          "slug": "2026-12-09",
+          "category": "ExamGates & QA Testing"
+        },
+        {
+          "no": 2,
+          "date": "2026-12-10",
+          "day": "Thursday",
+          "type": "work",
+          "title": "Pengujian Fitur EduGates dan Pengecekan Kesiapan Production",
+          "summary": "Melakukan pengujian terhadap berbagai fitur EduGates, mencatat kendala maupun masalah yang ditemukan, serta menyampaikan feedback kepada tim developer Interlace sebagai bahan evaluasi dan perbaikan. Selain itu, membantu persiapan menuju production dengan melakukan pengecekan kesiapan website, mencakup landing page, fitur kampus, dan fitur program studi.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melakukan pengujian terhadap berbagai fitur EduGates, mencatat kendala maupun masalah yang ditemukan.",
+            "Menyampaikan feedback kepada tim developer Interlace sebagai bahan evaluasi dan perbaikan.",
+            "Membantu persiapan menuju production dengan melakukan pengecekan kesiapan website, mencakup landing page, fitur kampus, dan fitur program studi."
+          ],
+          "tools": [
+            "EduGates Web",
+            "QA Checklist",
+            "Bug Reporting"
+          ],
+          "output": "Daftar temuan bug, feedback perbaikan untuk tim developer, serta checklist kesiapan website menuju production.",
+          "learning": "Memahami ketelitian proses Quality Assurance pra-rilis dan pentingnya komunikasi feedback yang jelas dengan tim developer.",
+          "reflection": "Mengecek kesiapan fitur satu per satu menjelang production membuat saya makin menghargai detail kecil yang menentukan kenyamanan pengguna.",
+          "images": [
+            "/static/images/docs/tim-it-1.jpg"
+          ],
+          "slug": "2026-12-10",
+          "category": "ExamGates & QA Testing"
+        },
+        {
+          "no": 1,
+          "date": "2026-12-11",
+          "day": "Friday",
+          "type": "work",
+          "title": "Final Rechecking Website dan Testing CBT EduGates",
+          "summary": "Melakukan pengecekan dan pemeriksaan ulang terhadap website EduGates untuk memastikan kesiapan fitur sebelum production, khususnya pada landing page, fitur kampus, dan fitur program studi. Pada hari yang sama, tim developer Interlace turut melakukan pengujian terhadap fitur CBT EduGates menggunakan paket soal yang telah disiapkan sebagai bagian dari proses validasi fitur.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melakukan pengecekan dan pemeriksaan ulang terhadap website EduGates untuk memastikan kesiapan fitur sebelum production, khususnya pada landing page, fitur kampus, dan fitur program studi.",
+            "Tim developer Interlace turut melakukan pengujian terhadap fitur CBT EduGates menggunakan paket soal yang telah disiapkan sebagai bagian dari proses validasi fitur."
+          ],
+          "tools": [
+            "EduGates CBT",
+            "EduGates Web",
+            "QA Checklist",
+            "Bug Reporting",
+            "ExamGates",
+            "Bank Soal UTBK/SNBT"
+          ],
+          "output": "Hasil verifikasi akhir kesiapan production website EduGates (landing page, kampus, prodi) dan validasi fitur CBT.",
+          "learning": "Memahami ketelitian proses Quality Assurance pra-rilis dan pentingnya komunikasi feedback yang jelas dengan tim developer.",
+          "reflection": "Menyaksikan fitur EduGates dan CBT diuji bersama tim developer menjelang production menjadi penutup fase yang sangat berkesan dalam perjalanan magang ini.",
+          "images": [
+            "/static/images/docs/tim-it-2.jpg",
+            "/static/images/docs/bimbingan-1.jpg"
+          ],
+          "slug": "2026-12-11",
+          "category": "ExamGates & QA Testing"
+        }
+      ]
+    }
+  ]
+}

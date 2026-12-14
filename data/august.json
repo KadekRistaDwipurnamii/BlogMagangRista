@@ -1,0 +1,520 @@
+{
+  "month": "August",
+  "year": 2026,
+  "weeks": [
+    {
+      "week": 1,
+      "label": "Week 1",
+      "start_date": "2026-08-03",
+      "end_date": "2026-08-07",
+      "entries": [
+        {
+          "date": "2026-08-03",
+          "day": "Monday",
+          "type": "work",
+          "title": "Onboarding & Introduction to Interlace Studies",
+          "summary": "Mengikuti kegiatan onboarding dan pengenalan umum mengenai Interlace Studies, digital marketing, call center, IT Australia & Genuine Solutions, serta pengenalan project management dan Agile workflow.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Mengikuti kegiatan onboarding dan pengenalan umum mengenai Interlace Studies, digital marketing, call center, IT Australia & Genuine Solutions.",
+            "Pengenalan project management dan Agile workflow."
+          ],
+          "tools": [
+            "Agile / Scrum",
+            "Project Management",
+            "Interlace Ecosystem"
+          ],
+          "output": "Pemahaman struktur organisasi Interlace Studies Bali, divisi IT Australia, dan alur kerja Agile untuk periode magang.",
+          "learning": "Memahami bagaimana tim lintas divisi (marketing, operasional, hingga IT) berkolaborasi dalam alur Agile di lingkungan kerja nyata.",
+          "reflection": "Hari yang penuh semangat — mendapatkan gambaran utuh lingkungan kerja profesional di Interlace Studies Bali membuat saya makin antusias menjalani magang ini.",
+          "images": [
+            "/static/images/docs/onboarding.jpg"
+          ],
+          "category": "Onboarding & Foundations"
+        },
+        {
+          "date": "2026-08-04",
+          "day": "Tuesday",
+          "type": "work",
+          "title": "Product Development & Technical Introduction",
+          "summary": "Mempelajari proses pengembangan produk, konsep MVP, CRM dan QA workflow, serta pengenalan React dan TypeScript sebagai bagian dari teknologi yang digunakan dalam pengembangan aplikasi.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Mempelajari proses pengembangan produk, konsep MVP, CRM dan QA workflow.",
+            "Pengenalan React dan TypeScript sebagai bagian dari teknologi yang digunakan dalam pengembangan aplikasi."
+          ],
+          "tools": [
+            "React",
+            "TypeScript",
+            "CRM Workflow",
+            "MVP Framework",
+            "QA Workflow"
+          ],
+          "output": "Catatan pemahaman siklus MVP, alur kerja CRM & QA, serta dasar arsitektur frontend React dan TypeScript.",
+          "learning": "Mengenal keterkaitan antara perancangan produk berbasis MVP, proses QA, dan stack frontend modern React + TypeScript.",
+          "reflection": "Banyak wawasan teknis dan alur produk baru yang sebelumnya hanya saya dengar di teori perkuliahan, kini terlihat langsung penerapannya.",
+          "images": [],
+          "category": "Onboarding & Foundations"
+        },
+        {
+          "date": "2026-08-05",
+          "day": "Wednesday",
+          "type": "work",
+          "title": "Technical Workflow, UI Slicing & AI Automation",
+          "summary": "Mempelajari admission dashboard dan query optimization, technical brief, UI slicing best practices, serta pengenalan AI automation dan Hermes Agent dalam mendukung proses pengembangan produk.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Mempelajari admission dashboard dan query optimization, technical brief, UI slicing best practices.",
+            "Pengenalan AI automation dan Hermes Agent dalam mendukung proses pengembangan produk."
+          ],
+          "tools": [
+            "Hermes Agent",
+            "AI Automation",
+            "UI Slicing",
+            "Query Optimization"
+          ],
+          "output": "Pemahaman teknis alur admission dashboard, query optimization, UI slicing best practices, dan konsep AI automation.",
+          "learning": "Mempelajari pentingnya optimasi query, standar UI slicing yang rapi, serta potensi AI automation untuk mempercepat workflow.",
+          "reflection": "Sesi pengenalan workflow teknis ini membuka sudut pandang baru tentang bagaimana efisiensi dan kualitas dijaga dalam tim IT.",
+          "images": [],
+          "category": "Onboarding & Foundations"
+        },
+        {
+          "date": "2026-08-06",
+          "day": "Thursday",
+          "type": "work",
+          "title": "Scraping, Data Collection & DevOps",
+          "summary": "Mengikuti pengenalan scraping dan data collection, migration dashboard, machine learning, serta konsep DevOps dan penggunaan Docker dalam mendukung proses pengembangan dan pengelolaan aplikasi.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Mengikuti pengenalan scraping dan data collection, migration dashboard, machine learning.",
+            "Konsep DevOps dan penggunaan Docker dalam mendukung proses pengembangan dan pengelolaan aplikasi."
+          ],
+          "tools": [
+            "Docker",
+            "DevOps",
+            "Web Scraping",
+            "Machine Learning"
+          ],
+          "output": "Rangkuman konsep web scraping, migration dashboard, dasar machine learning, serta pengenalan kontainerisasi Docker.",
+          "learning": "Memahami peran DevOps dan Docker dalam menjaga konsistensi environment pengembangan dan proses pengumpulan data.",
+          "reflection": "Melihat langsung bagaimana data, automation, dan DevOps saling terhubung memberi fondasi kuat sebelum terjun ke proyek utama.",
+          "images": [],
+          "category": "Onboarding & Foundations"
+        },
+        {
+          "date": "2026-08-07",
+          "day": "Friday",
+          "type": "work",
+          "title": "Project Management & Internship Roadmap",
+          "summary": "Mempelajari sistem pengelolaan project, task splitting, internship roadmap, serta mengikuti sesi mengenai Genuine Solutions dan cara menghadapi tantangan dalam pengembangan project.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Mempelajari sistem pengelolaan project, task splitting, internship roadmap.",
+            "Mengikuti sesi mengenai Genuine Solutions dan cara menghadapi tantangan dalam pengembangan project."
+          ],
+          "tools": [
+            "Task Splitting",
+            "Internship Roadmap"
+          ],
+          "output": "Peta jalan magang (internship roadmap) dan pemahaman teknis task splitting untuk pengerjaan proyek.",
+          "learning": "Belajar memecah target besar menjadi task-task terukur agar pengerjaan proyek magang tetap terarah.",
+          "reflection": "Dengan roadmap dan pembagian tugas yang jelas, saya merasa lebih siap dan percaya diri memasuki fase pengerjaan proyek EduGates.",
+          "images": [
+            "/static/images/docs/standup-1.jpg"
+          ],
+          "category": "Onboarding & Foundations"
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "label": "Week 2",
+      "start_date": "2026-08-10",
+      "end_date": "2026-08-14",
+      "entries": [
+        {
+          "date": "2026-08-10",
+          "day": "Monday",
+          "type": "work",
+          "title": "Introduction to Edugates Project",
+          "summary": "Memulai pengerjaan project Edugates dengan mempelajari latar belakang, tujuan, target pengguna, serta permasalahan yang ingin diselesaikan melalui platform. Memahami gambaran umum fitur dan kebutuhan data yang diperlukan dalam project.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Memulai pengerjaan project Edugates dengan mempelajari latar belakang, tujuan, target pengguna, serta permasalahan yang ingin diselesaikan melalui platform.",
+            "Memahami gambaran umum fitur dan kebutuhan data yang diperlukan dalam project."
+          ],
+          "tools": [
+            "Spatial / Geo Coordinates",
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset",
+            "Media Asset Extraction"
+          ],
+          "output": "Dokumen pemahaman awal proyek EduGates mencakup latar belakang, target pengguna, gambaran fitur, dan kebutuhan data.",
+          "learning": "Mengasah ketelitian eksplorasi struktur DOM website pendidikan yang beragam dan menjaga konsistensi validasi hasil scraping.",
+          "reflection": "Setiap website kampus punya struktur yang unik — tantangannya justru melatih kesabaran dan ketelitian saya dalam mengekstrak data bersih.",
+          "images": [],
+          "category": "Data Scraping & Validation"
+        },
+        {
+          "date": "2026-08-11",
+          "day": "Tuesday",
+          "type": "work",
+          "title": "Scholarship Data Exploration",
+          "summary": "Melakukan eksplorasi kebutuhan data beasiswa untuk mendukung project Edugates. Mengidentifikasi berbagai sumber informasi beasiswa dan mempelajari struktur data yang dapat dikumpulkan dari website terkait.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melakukan eksplorasi kebutuhan data beasiswa untuk mendukung project Edugates.",
+            "Mengidentifikasi berbagai sumber informasi beasiswa dan mempelajari struktur data yang dapat dikumpulkan dari website terkait."
+          ],
+          "tools": [
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset",
+            "Scholarship Sources",
+            "Academic & Tuition Data"
+          ],
+          "output": "Progres dataset terstruktur dan hasil pengecekan kualitas untuk tahapan Scholarship Data Exploration.",
+          "learning": "Mengasah ketelitian eksplorasi struktur DOM website pendidikan yang beragam dan menjaga konsistensi validasi hasil scraping.",
+          "reflection": "Melihat dataset pendidikan semakin lengkap hari demi hari memberi rasa puas tersendiri karena data inilah yang akan membantu banyak calon mahasiswa.",
+          "images": [],
+          "category": "Data Scraping & Validation"
+        },
+        {
+          "date": "2026-08-12",
+          "day": "Wednesday",
+          "type": "work",
+          "title": "Scholarship Data Scraping",
+          "summary": "Memulai proses scraping data beasiswa dari beberapa sumber website. Mempelajari struktur halaman dan pola informasi yang tersedia serta melakukan pengujian untuk memperoleh data beasiswa secara terstruktur.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Memulai proses scraping data beasiswa dari beberapa sumber website.",
+            "Mempelajari struktur halaman dan pola informasi yang tersedia serta melakukan pengujian untuk memperoleh data beasiswa secara terstruktur."
+          ],
+          "tools": [
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset",
+            "Scholarship Sources",
+            "Academic & Tuition Data"
+          ],
+          "output": "Progres dataset terstruktur dan hasil pengecekan kualitas untuk tahapan Scholarship Data Scraping.",
+          "learning": "Mengasah ketelitian eksplorasi struktur DOM website pendidikan yang beragam dan menjaga konsistensi validasi hasil scraping.",
+          "reflection": "Validasi ulang terasa memakan waktu, tetapi jauh lebih baik menemukan ketidakkonsistenan di awal daripada saat data sudah dipakai di sistem.",
+          "images": [],
+          "category": "Data Scraping & Validation"
+        },
+        {
+          "date": "2026-08-13",
+          "day": "Thursday",
+          "type": "work",
+          "title": "Scholarship Scraping Development",
+          "summary": "Melanjutkan pengembangan proses scraping data beasiswa. Melakukan penyesuaian terhadap scraper berdasarkan struktur website serta melakukan pengecekan terhadap data yang berhasil dikumpulkan.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan pengembangan proses scraping data beasiswa.",
+            "Melakukan penyesuaian terhadap scraper berdasarkan struktur website serta melakukan pengecekan terhadap data yang berhasil dikumpulkan."
+          ],
+          "tools": [
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset",
+            "Scholarship Sources",
+            "Academic & Tuition Data"
+          ],
+          "output": "Progres dataset terstruktur dan hasil pengecekan kualitas untuk tahapan Scholarship Scraping Development.",
+          "learning": "Mengasah ketelitian eksplorasi struktur DOM website pendidikan yang beragam dan menjaga konsistensi validasi hasil scraping.",
+          "reflection": "Proses pengumpulan dan perapian data ini mengajarkan saya pentingnya konsistensi skema dan disiplin dokumentasi hasil ekstraksi.",
+          "images": [],
+          "category": "Data Scraping & Validation"
+        },
+        {
+          "date": "2026-08-14",
+          "day": "Friday",
+          "type": "work",
+          "title": "Scholarship Data Collection & Validation",
+          "summary": "Melanjutkan proses pengumpulan data beasiswa dan melakukan validasi awal terhadap hasil scraping. Mengecek kelengkapan informasi yang diperoleh dan mengidentifikasi data yang masih perlu diperbaiki atau dilengkapi.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan proses pengumpulan data beasiswa dan melakukan validasi awal terhadap hasil scraping.",
+            "Mengecek kelengkapan informasi yang diperoleh dan mengidentifikasi data yang masih perlu diperbaiki atau dilengkapi."
+          ],
+          "tools": [
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset",
+            "Scholarship Sources",
+            "Data Validation"
+          ],
+          "output": "Progres dataset terstruktur dan hasil pengecekan kualitas untuk tahapan Scholarship Data Collection & Validation.",
+          "learning": "Mengasah ketelitian eksplorasi struktur DOM website pendidikan yang beragam dan menjaga konsistensi validasi hasil scraping.",
+          "reflection": "Setiap website kampus punya struktur yang unik — tantangannya justru melatih kesabaran dan ketelitian saya dalam mengekstrak data bersih.",
+          "images": [],
+          "category": "Data Scraping & Validation"
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "label": "Week 3",
+      "start_date": "2026-08-17",
+      "end_date": "2026-08-21",
+      "entries": [
+        {
+          "date": "2026-08-17",
+          "day": "Monday",
+          "type": "dayoff",
+          "title": "Day Off – National Holiday",
+          "summary": "Day-off dalam rangka Hari Kemerdekaan Republik Indonesia.",
+          "location": "Interlace Studies Bali",
+          "activities": [],
+          "tools": [],
+          "output": "",
+          "learning": "",
+          "reflection": "",
+          "images": [],
+          "category": "Day Off"
+        },
+        {
+          "date": "2026-08-18",
+          "day": "Tuesday",
+          "type": "work",
+          "title": "User Research – Undiksha",
+          "summary": "Melaksanakan kegiatan penerjunan ke Universitas Pendidikan Ganesha untuk melakukan user research kepada calon pengguna Edugates, yaitu mahasiswa baru yang sedang mengikuti rangkaian kegiatan pengenalan kampus. Melakukan wawancara untuk memahami pengalaman dan kebutuhan mereka dalam mencari informasi pendidikan.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melaksanakan kegiatan penerjunan ke Universitas Pendidikan Ganesha untuk melakukan user research kepada calon pengguna Edugates, yaitu mahasiswa baru yang sedang mengikuti rangkaian kegiatan pengenalan kampus.",
+            "Melakukan wawancara untuk memahami pengalaman dan kebutuhan mereka dalam mencari informasi pendidikan."
+          ],
+          "tools": [
+            "User Interview",
+            "Research Notes",
+            "EduGates Discovery"
+          ],
+          "output": "Catatan wawancara dan temuan awal pengalaman calon pengguna dalam mencari informasi kampus, prodi, dan beasiswa.",
+          "learning": "Melatih kemampuan menggali kebutuhan nyata pengguna secara empatik tanpa mengarahkan jawaban responden.",
+          "reflection": "Berinteraksi langsung dengan mahasiswa baru memberi energi positif — mendengar cerita mereka secara langsung membuat tujuan EduGates terasa sangat nyata.",
+          "images": [],
+          "category": "UX Research & Product"
+        },
+        {
+          "date": "2026-08-19",
+          "day": "Wednesday",
+          "type": "work",
+          "title": "User Interview – New Students",
+          "summary": "Melanjutkan wawancara dengan mahasiswa baru Undiksha. Menggali informasi mengenai cara mahasiswa mencari informasi perguruan tinggi, program studi, beasiswa, serta faktor yang dipertimbangkan ketika menentukan pilihan pendidikan.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan wawancara dengan mahasiswa baru Undiksha.",
+            "Menggali informasi mengenai cara mahasiswa mencari informasi perguruan tinggi, program studi, beasiswa.",
+            "Faktor yang dipertimbangkan ketika menentukan pilihan pendidikan."
+          ],
+          "tools": [
+            "User Interview",
+            "Research Notes",
+            "EduGates Discovery"
+          ],
+          "output": "Catatan wawancara dan temuan awal pengalaman calon pengguna dalam mencari informasi kampus, prodi, dan beasiswa.",
+          "learning": "Melatih kemampuan menggali kebutuhan nyata pengguna secara empatik tanpa mengarahkan jawaban responden.",
+          "reflection": "Setiap wawancara selalu memunculkan perspektif baru yang tidak terpikirkan sebelumnya; riset langsung memang tak tergantikan.",
+          "images": [],
+          "category": "UX Research & Product"
+        },
+        {
+          "date": "2026-08-20",
+          "day": "Thursday",
+          "type": "work",
+          "title": "User Interview & Data Collection",
+          "summary": "Melanjutkan proses user research melalui wawancara kepada mahasiswa baru. Mengumpulkan berbagai permasalahan dan pengalaman pengguna dalam memperoleh informasi pendidikan dari berbagai sumber.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan proses user research melalui wawancara kepada mahasiswa baru.",
+            "Mengumpulkan berbagai permasalahan dan pengalaman pengguna dalam memperoleh informasi pendidikan dari berbagai sumber."
+          ],
+          "tools": [
+            "User Interview",
+            "Research Notes",
+            "EduGates Discovery"
+          ],
+          "output": "Catatan wawancara dan temuan awal pengalaman calon pengguna dalam mencari informasi kampus, prodi, dan beasiswa.",
+          "learning": "Melatih kemampuan menggali kebutuhan nyata pengguna secara empatik tanpa mengarahkan jawaban responden.",
+          "reflection": "Mengubah puluhan catatan wawancara menjadi pola dan POV yang terstruktur terasa menantang, tetapi sangat memuaskan saat benang merahnya terlihat.",
+          "images": [],
+          "category": "UX Research & Product"
+        },
+        {
+          "date": "2026-08-21",
+          "day": "Friday",
+          "type": "work",
+          "title": "User Research Completion",
+          "summary": "Menyelesaikan kegiatan wawancara dengan calon pengguna Edugates. Secara keseluruhan berhasil memperoleh data dari 22 mahasiswa baru sebagai bahan untuk memahami kebutuhan dan permasalahan pengguna.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Menyelesaikan kegiatan wawancara dengan calon pengguna Edugates.",
+            "Berhasil memperoleh data dari 22 mahasiswa baru sebagai bahan untuk memahami kebutuhan dan permasalahan pengguna."
+          ],
+          "tools": [
+            "User Interview",
+            "Research Notes",
+            "EduGates Discovery"
+          ],
+          "output": "Terkumpulnya dataset hasil wawancara kualitatif dari 22 mahasiswa baru Universitas Pendidikan Ganesha.",
+          "learning": "Melatih kemampuan menggali kebutuhan nyata pengguna secara empatik tanpa mengarahkan jawaban responden.",
+          "reflection": "Proses ideasi dan prioritas fitur bersama tim mengajarkan saya bahwa produk yang baik selalu berawal dari empati terhadap masalah pengguna.",
+          "images": [],
+          "category": "UX Research & Product"
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "label": "Week 4",
+      "start_date": "2026-08-24",
+      "end_date": "2026-08-28",
+      "entries": [
+        {
+          "date": "2026-08-24",
+          "day": "Monday",
+          "type": "work",
+          "title": "User Research Analysis",
+          "summary": "Menganalisis hasil wawancara yang telah dikumpulkan dari calon pengguna. Mengelompokkan jawaban berdasarkan pola permasalahan dan kebutuhan pengguna dalam mencari informasi pendidikan, perguruan tinggi, program studi, dan beasiswa.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Menganalisis hasil wawancara yang telah dikumpulkan dari calon pengguna.",
+            "Mengelompokkan jawaban berdasarkan pola permasalahan dan kebutuhan pengguna dalam mencari informasi pendidikan, perguruan tinggi, program studi, dan beasiswa."
+          ],
+          "tools": [
+            "User Interview",
+            "Research Notes",
+            "EduGates Discovery"
+          ],
+          "output": "Catatan wawancara dan temuan awal pengalaman calon pengguna dalam mencari informasi kampus, prodi, dan beasiswa.",
+          "learning": "Melatih kemampuan menggali kebutuhan nyata pengguna secara empatik tanpa mengarahkan jawaban responden.",
+          "reflection": "Berinteraksi langsung dengan mahasiswa baru memberi energi positif — mendengar cerita mereka secara langsung membuat tujuan EduGates terasa sangat nyata.",
+          "images": [],
+          "category": "UX Research & Product"
+        },
+        {
+          "date": "2026-08-25",
+          "day": "Tuesday",
+          "type": "work",
+          "title": "User Insight & Problem Identification",
+          "summary": "Melanjutkan analisis hasil user research untuk mengidentifikasi insight dan permasalahan utama pengguna. Menyusun beberapa pola permasalahan berdasarkan kesamaan jawaban dari hasil wawancara.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan analisis hasil user research untuk mengidentifikasi insight dan permasalahan utama pengguna.",
+            "Menyusun beberapa pola permasalahan berdasarkan kesamaan jawaban dari hasil wawancara."
+          ],
+          "tools": [
+            "User Interview",
+            "Research Notes",
+            "EduGates Discovery"
+          ],
+          "output": "Pemetaan pola permasalahan dan daftar insight utama pengguna dari transkrip wawancara mahasiswa baru.",
+          "learning": "Melatih kemampuan menggali kebutuhan nyata pengguna secara empatik tanpa mengarahkan jawaban responden.",
+          "reflection": "Setiap wawancara selalu memunculkan perspektif baru yang tidak terpikirkan sebelumnya; riset langsung memang tak tergantikan.",
+          "images": [],
+          "category": "UX Research & Product"
+        },
+        {
+          "date": "2026-08-26",
+          "day": "Wednesday",
+          "type": "work",
+          "title": "POV Statement – Edugates",
+          "summary": "Merumuskan Point of View (POV) berdasarkan hasil user research dan insight yang telah ditemukan. Menentukan kebutuhan serta permasalahan pengguna yang akan menjadi dasar dalam menentukan solusi dan arah pengembangan fitur Edugates.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Merumuskan Point of View (POV) berdasarkan hasil user research dan insight yang telah ditemukan.",
+            "Menentukan kebutuhan serta permasalahan pengguna yang akan menjadi dasar dalam menentukan solusi dan arah pengembangan fitur Edugates."
+          ],
+          "tools": [
+            "POV Statement",
+            "Design Thinking",
+            "User Insights"
+          ],
+          "output": "Rumusan Point of View (POV) Statement resmi sebagai fondasi penentuan fitur proyek EduGates.",
+          "learning": "Memahami cara menerjemahkan data wawancara mentah menjadi pernyataan masalah (POV) yang tajam dan terfokus pada pengguna.",
+          "reflection": "Mengubah puluhan catatan wawancara menjadi pola dan POV yang terstruktur terasa menantang, tetapi sangat memuaskan saat benang merahnya terlihat.",
+          "images": [],
+          "category": "UX Research & Product"
+        },
+        {
+          "date": "2026-08-27",
+          "day": "Thursday",
+          "type": "work",
+          "title": "Feature Ideation – Edugates",
+          "summary": "Melakukan brainstorming dan ideasi solusi berdasarkan hasil POV dan user research. Mengeksplorasi berbagai fitur yang dapat membantu pengguna dalam memperoleh informasi perguruan tinggi, program studi, beasiswa, dan pilihan pendidikan.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melakukan brainstorming dan ideasi solusi berdasarkan hasil POV dan user research.",
+            "Mengeksplorasi berbagai fitur yang dapat membantu pengguna dalam memperoleh informasi perguruan tinggi, program studi, beasiswa, dan pilihan pendidikan."
+          ],
+          "tools": [
+            "POV Statement",
+            "Design Thinking",
+            "User Insights"
+          ],
+          "output": "Kumpulan ide solusi dan konsep fitur EduGates yang selaras dengan kebutuhan calon pengguna.",
+          "learning": "Belajar menyeimbangkan kreativitas ide fitur dengan prioritas dampak paling tinggi bagi pengguna utama.",
+          "reflection": "Proses ideasi dan prioritas fitur bersama tim mengajarkan saya bahwa produk yang baik selalu berawal dari empati terhadap masalah pengguna.",
+          "images": [],
+          "category": "UX Research & Product"
+        },
+        {
+          "date": "2026-08-28",
+          "day": "Friday",
+          "type": "work",
+          "title": "Feature Prioritization",
+          "summary": "Melakukan pengelompokan dan prioritas terhadap ide fitur berdasarkan kebutuhan pengguna. Membahas fitur yang dapat menjadi solusi terhadap permasalahan utama yang ditemukan pada proses user research.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melakukan pengelompokan dan prioritas terhadap ide fitur berdasarkan kebutuhan pengguna.",
+            "Membahas fitur yang dapat menjadi solusi terhadap permasalahan utama yang ditemukan pada proses user research."
+          ],
+          "tools": [
+            "Brainstorming",
+            "Feature Prioritization",
+            "Product Discovery"
+          ],
+          "output": "Daftar fitur prioritas EduGates berdasarkan tingkat urgensi permasalahan pengguna.",
+          "learning": "Belajar menyeimbangkan kreativitas ide fitur dengan prioritas dampak paling tinggi bagi pengguna utama.",
+          "reflection": "Berinteraksi langsung dengan mahasiswa baru memberi energi positif — mendengar cerita mereka secara langsung membuat tujuan EduGates terasa sangat nyata.",
+          "images": [],
+          "category": "UX Research & Product"
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "label": "Week 5",
+      "start_date": "2026-08-31",
+      "end_date": "2026-08-31",
+      "entries": [
+        {
+          "date": "2026-08-31",
+          "day": "Monday",
+          "type": "work",
+          "title": "Edugates Data Requirement & Source Exploration",
+          "summary": "Mengidentifikasi kebutuhan data untuk mendukung fitur Edugates. Mengeksplorasi berbagai sumber data perguruan tinggi dan beasiswa serta menentukan informasi yang perlu dikumpulkan untuk digunakan dalam sistem.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Mengidentifikasi kebutuhan data untuk mendukung fitur Edugates.",
+            "Mengeksplorasi berbagai sumber data perguruan tinggi dan beasiswa serta menentukan informasi yang perlu dikumpulkan untuk digunakan dalam sistem."
+          ],
+          "tools": [
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset",
+            "Scholarship Sources"
+          ],
+          "output": "Spesifikasi kebutuhan data perguruan tinggi dan beasiswa beserta daftar sumber website target.",
+          "learning": "Mengasah ketelitian eksplorasi struktur DOM website pendidikan yang beragam dan menjaga konsistensi validasi hasil scraping.",
+          "reflection": "Melihat dataset pendidikan semakin lengkap hari demi hari memberi rasa puas tersendiri karena data inilah yang akan membantu banyak calon mahasiswa.",
+          "images": [],
+          "category": "Data Scraping & Validation"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,582 @@
+{
+  "month": "October",
+  "year": 2026,
+  "weeks": [
+    {
+      "week": 1,
+      "label": "Week 1",
+      "start_date": "2026-10-01",
+      "end_date": "2026-10-02",
+      "entries": [
+        {
+          "no": 52,
+          "date": "2026-10-01",
+          "day": "Thursday",
+          "type": "work",
+          "title": "University Data & Curriculum Scraping",
+          "summary": "Melanjutkan proses scraping data perguruan tinggi dan berhasil mengumpulkan data dari 5 perguruan tinggi, termasuk informasi program studi, kurikulum, UKT, dan IPI. Melakukan pengecekan hasil scraping dan menemukan bahwa pada beberapa perguruan tinggi, informasi kurikulum yang tersedia belum lengkap sehingga diperlukan proses pengecekan dan scraping lanjutan.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan proses scraping data perguruan tinggi dan berhasil mengumpulkan data dari 5 perguruan tinggi, termasuk informasi program studi, kurikulum, UKT, dan IPI.",
+            "Melakukan pengecekan hasil scraping dan menemukan bahwa pada beberapa perguruan tinggi, informasi kurikulum yang tersedia belum lengkap sehingga diperlukan proses pengecekan dan scraping lanjutan."
+          ],
+          "tools": [
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset",
+            "Academic & Tuition Data"
+          ],
+          "output": "Dataset 5 perguruan tinggi (prodi, kurikulum, UKT, IPI) beserta daftar evaluasi kelengkapan kurikulum.",
+          "learning": "Mengasah ketelitian eksplorasi struktur DOM website pendidikan yang beragam dan menjaga konsistensi validasi hasil scraping.",
+          "reflection": "Setiap website kampus punya struktur yang unik — tantangannya justru melatih kesabaran dan ketelitian saya dalam mengekstrak data bersih.",
+          "images": [],
+          "slug": "2026-10-01",
+          "category": "Data Scraping & Validation"
+        },
+        {
+          "no": 51,
+          "date": "2026-10-02",
+          "day": "Friday",
+          "type": "work",
+          "title": "University Data Scraping",
+          "summary": "Melanjutkan proses scraping data perguruan tinggi di Indonesia dengan fokus pada perguruan tinggi negeri (PTN). Mengumpulkan informasi kampus, program studi, kurikulum, UKT, dan IPI serta melakukan pengecekan terhadap hasil data yang diperoleh.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan proses scraping data perguruan tinggi di Indonesia dengan fokus pada perguruan tinggi negeri (PTN).",
+            "Mengumpulkan informasi kampus, program studi, kurikulum, UKT, dan IPI serta melakukan pengecekan terhadap hasil data yang diperoleh."
+          ],
+          "tools": [
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset",
+            "Academic & Tuition Data"
+          ],
+          "output": "Progres dataset terstruktur dan hasil pengecekan kualitas untuk tahapan University Data Scraping.",
+          "learning": "Mengasah ketelitian eksplorasi struktur DOM website pendidikan yang beragam dan menjaga konsistensi validasi hasil scraping.",
+          "reflection": "Melihat dataset pendidikan semakin lengkap hari demi hari memberi rasa puas tersendiri karena data inilah yang akan membantu banyak calon mahasiswa.",
+          "images": [],
+          "slug": "2026-10-02",
+          "category": "Data Scraping & Validation"
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "label": "Week 2",
+      "start_date": "2026-10-05",
+      "end_date": "2026-10-09",
+      "entries": [
+        {
+          "no": 50,
+          "date": "2026-10-05",
+          "day": "Monday",
+          "type": "work",
+          "title": "PTN Data Collection & Scraping",
+          "summary": "Melanjutkan pengumpulan data perguruan tinggi negeri dari berbagai sumber website resmi. Melakukan scraping informasi kampus dan program studi serta mengidentifikasi sumber data yang dapat digunakan untuk melengkapi informasi perguruan tinggi.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan pengumpulan data perguruan tinggi negeri dari berbagai sumber website resmi.",
+            "Melakukan scraping informasi kampus dan program studi serta mengidentifikasi sumber data yang dapat digunakan untuk melengkapi informasi perguruan tinggi."
+          ],
+          "tools": [
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset"
+          ],
+          "output": "Progres dataset terstruktur dan hasil pengecekan kualitas untuk tahapan PTN Data Collection & Scraping.",
+          "learning": "Mengasah ketelitian eksplorasi struktur DOM website pendidikan yang beragam dan menjaga konsistensi validasi hasil scraping.",
+          "reflection": "Validasi ulang terasa memakan waktu, tetapi jauh lebih baik menemukan ketidakkonsistenan di awal daripada saat data sudah dipakai di sistem.",
+          "images": [],
+          "slug": "2026-10-05",
+          "category": "Data Scraping & Validation"
+        },
+        {
+          "no": 49,
+          "date": "2026-10-06",
+          "day": "Tuesday",
+          "type": "work",
+          "title": "University Curriculum & Tuition Scraping",
+          "summary": "Melakukan scraping data kurikulum dan biaya pendidikan pada sejumlah perguruan tinggi negeri. Mengumpulkan informasi mata kuliah, distribusi kurikulum, UKT, dan IPI untuk masing-masing program studi.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melakukan scraping data kurikulum dan biaya pendidikan pada sejumlah perguruan tinggi negeri.",
+            "Mengumpulkan informasi mata kuliah, distribusi kurikulum, UKT, dan IPI untuk masing-masing program studi."
+          ],
+          "tools": [
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset",
+            "Academic & Tuition Data"
+          ],
+          "output": "Progres dataset terstruktur dan hasil pengecekan kualitas untuk tahapan University Curriculum & Tuition Scraping.",
+          "learning": "Mengasah ketelitian eksplorasi struktur DOM website pendidikan yang beragam dan menjaga konsistensi validasi hasil scraping.",
+          "reflection": "Proses pengumpulan dan perapian data ini mengajarkan saya pentingnya konsistensi skema dan disiplin dokumentasi hasil ekstraksi.",
+          "images": [],
+          "slug": "2026-10-06",
+          "category": "Data Scraping & Validation"
+        },
+        {
+          "no": 48,
+          "date": "2026-10-07",
+          "day": "Wednesday",
+          "type": "work",
+          "title": "University Data Scraping & Validation",
+          "summary": "Melanjutkan proses pengambilan data kampus dan program studi. Melakukan pengecekan kelengkapan serta konsistensi informasi yang diperoleh dari masing-masing website perguruan tinggi.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan proses pengambilan data kampus dan program studi.",
+            "Melakukan pengecekan kelengkapan serta konsistensi informasi yang diperoleh dari masing-masing website perguruan tinggi."
+          ],
+          "tools": [
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset",
+            "Data Validation"
+          ],
+          "output": "Progres dataset terstruktur dan hasil pengecekan kualitas untuk tahapan University Data Scraping & Validation.",
+          "learning": "Mengasah ketelitian eksplorasi struktur DOM website pendidikan yang beragam dan menjaga konsistensi validasi hasil scraping.",
+          "reflection": "Setiap website kampus punya struktur yang unik — tantangannya justru melatih kesabaran dan ketelitian saya dalam mengekstrak data bersih.",
+          "images": [],
+          "slug": "2026-10-07",
+          "category": "Data Scraping & Validation"
+        },
+        {
+          "no": 47,
+          "date": "2026-10-08",
+          "day": "Thursday",
+          "type": "work",
+          "title": "Kedinasan University Data Exploration",
+          "summary": "Mulai memperluas cakupan pengumpulan data dengan mengeksplorasi perguruan tinggi kedinasan di Indonesia. Mengidentifikasi website resmi dan sumber informasi yang dapat digunakan untuk memperoleh data kampus serta program studi.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Mulai memperluas cakupan pengumpulan data dengan mengeksplorasi perguruan tinggi kedinasan di Indonesia.",
+            "Mengidentifikasi website resmi dan sumber informasi yang dapat digunakan untuk memperoleh data kampus serta program studi."
+          ],
+          "tools": [
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset"
+          ],
+          "output": "Progres dataset terstruktur dan hasil pengecekan kualitas untuk tahapan Kedinasan University Data Exploration.",
+          "learning": "Mengasah ketelitian eksplorasi struktur DOM website pendidikan yang beragam dan menjaga konsistensi validasi hasil scraping.",
+          "reflection": "Melihat dataset pendidikan semakin lengkap hari demi hari memberi rasa puas tersendiri karena data inilah yang akan membantu banyak calon mahasiswa.",
+          "images": [],
+          "slug": "2026-10-08",
+          "category": "Data Scraping & Validation"
+        },
+        {
+          "no": 46,
+          "date": "2026-10-09",
+          "day": "Friday",
+          "type": "work",
+          "title": "Kedinasan Data Scraping",
+          "summary": "Melakukan scraping informasi perguruan tinggi kedinasan, termasuk data institusi dan program studi. Mengeksplorasi struktur website masing-masing institusi serta menyesuaikan proses pengambilan data berdasarkan format informasi yang tersedia.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melakukan scraping informasi perguruan tinggi kedinasan, termasuk data institusi dan program studi.",
+            "Mengeksplorasi struktur website masing-masing institusi serta menyesuaikan proses pengambilan data berdasarkan format informasi yang tersedia."
+          ],
+          "tools": [
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset",
+            "Academic & Tuition Data"
+          ],
+          "output": "Progres dataset terstruktur dan hasil pengecekan kualitas untuk tahapan Kedinasan Data Scraping.",
+          "learning": "Mengasah ketelitian eksplorasi struktur DOM website pendidikan yang beragam dan menjaga konsistensi validasi hasil scraping.",
+          "reflection": "Validasi ulang terasa memakan waktu, tetapi jauh lebih baik menemukan ketidakkonsistenan di awal daripada saat data sudah dipakai di sistem.",
+          "images": [],
+          "slug": "2026-10-09",
+          "category": "Data Scraping & Validation"
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "label": "Week 3",
+      "start_date": "2026-10-12",
+      "end_date": "2026-10-16",
+      "entries": [
+        {
+          "no": 45,
+          "date": "2026-10-12",
+          "day": "Monday",
+          "type": "work",
+          "title": "PTN & Kedinasan Data Collection",
+          "summary": "Melanjutkan pengumpulan data perguruan tinggi dengan fokus pada PTN dan perguruan tinggi kedinasan. Melakukan pengecekan terhadap data institusi dan program studi serta mengidentifikasi informasi yang masih belum tersedia.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan pengumpulan data perguruan tinggi dengan fokus pada PTN dan perguruan tinggi kedinasan.",
+            "Melakukan pengecekan terhadap data institusi dan program studi serta mengidentifikasi informasi yang masih belum tersedia."
+          ],
+          "tools": [
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset"
+          ],
+          "output": "Progres dataset terstruktur dan hasil pengecekan kualitas untuk tahapan PTN & Kedinasan Data Collection.",
+          "learning": "Mengasah ketelitian eksplorasi struktur DOM website pendidikan yang beragam dan menjaga konsistensi validasi hasil scraping.",
+          "reflection": "Proses pengumpulan dan perapian data ini mengajarkan saya pentingnya konsistensi skema dan disiplin dokumentasi hasil ekstraksi.",
+          "images": [],
+          "slug": "2026-10-12",
+          "category": "Data Scraping & Validation"
+        },
+        {
+          "no": 44,
+          "date": "2026-10-13",
+          "day": "Tuesday",
+          "type": "work",
+          "title": "University Data Completion & Validation",
+          "summary": "Melanjutkan proses scraping dan melengkapi data perguruan tinggi dari berbagai sumber. Melakukan validasi awal terhadap informasi kampus dan program studi untuk memastikan data yang dikumpulkan sesuai dengan kebutuhan project Edugates.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan proses scraping dan melengkapi data perguruan tinggi dari berbagai sumber.",
+            "Melakukan validasi awal terhadap informasi kampus dan program studi untuk memastikan data yang dikumpulkan sesuai dengan kebutuhan project Edugates."
+          ],
+          "tools": [
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset",
+            "Data Validation"
+          ],
+          "output": "Progres dataset terstruktur dan hasil pengecekan kualitas untuk tahapan University Data Completion & Validation.",
+          "learning": "Mengasah ketelitian eksplorasi struktur DOM website pendidikan yang beragam dan menjaga konsistensi validasi hasil scraping.",
+          "reflection": "Setiap website kampus punya struktur yang unik — tantangannya justru melatih kesabaran dan ketelitian saya dalam mengekstrak data bersih.",
+          "images": [],
+          "slug": "2026-10-13",
+          "category": "Data Scraping & Validation"
+        },
+        {
+          "no": 43,
+          "date": "2026-10-14",
+          "day": "Wednesday",
+          "type": "dayoff",
+          "title": "Izin Kegiatan – Leadership Camp GenBI Kalinusra",
+          "summary": "Izin tidak mengikuti kegiatan magang karena mengikuti kegiatan Leadership Camp GenBI Kalinusra (Nasional) 2026.",
+          "location": "Interlace Studies Bali",
+          "activities": [],
+          "tools": [],
+          "output": "",
+          "learning": "",
+          "reflection": "",
+          "images": [],
+          "slug": "2026-10-14",
+          "category": "Day Off"
+        },
+        {
+          "no": 42,
+          "date": "2026-10-15",
+          "day": "Thursday",
+          "type": "dayoff",
+          "title": "Izin Kegiatan – Leadership Camp GenBI Kalinusra",
+          "summary": "Melanjutkan kegiatan Leadership Camp GenBI Kalinusra (Nasional) 2026 sehingga tidak mengikuti kegiatan magang.",
+          "location": "Interlace Studies Bali",
+          "activities": [],
+          "tools": [],
+          "output": "",
+          "learning": "",
+          "reflection": "",
+          "images": [],
+          "slug": "2026-10-15",
+          "category": "Day Off"
+        },
+        {
+          "no": 41,
+          "date": "2026-10-16",
+          "day": "Friday",
+          "type": "work",
+          "title": "University Data Scraping & Processing",
+          "summary": "Melanjutkan proses scraping data perguruan tinggi negeri dan kedinasan. Melakukan pengolahan serta pengecekan hasil scraping untuk memastikan informasi kampus dan program studi tersimpan sesuai struktur dataset yang dibutuhkan.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan proses scraping data perguruan tinggi negeri dan kedinasan.",
+            "Melakukan pengolahan serta pengecekan hasil scraping untuk memastikan informasi kampus dan program studi tersimpan sesuai struktur dataset yang dibutuhkan."
+          ],
+          "tools": [
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset",
+            "Academic & Tuition Data"
+          ],
+          "output": "Progres dataset terstruktur dan hasil pengecekan kualitas untuk tahapan University Data Scraping & Processing.",
+          "learning": "Mengasah ketelitian eksplorasi struktur DOM website pendidikan yang beragam dan menjaga konsistensi validasi hasil scraping.",
+          "reflection": "Melihat dataset pendidikan semakin lengkap hari demi hari memberi rasa puas tersendiri karena data inilah yang akan membantu banyak calon mahasiswa.",
+          "images": [],
+          "slug": "2026-10-16",
+          "category": "Data Scraping & Validation"
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "label": "Week 4",
+      "start_date": "2026-10-19",
+      "end_date": "2026-10-23",
+      "entries": [
+        {
+          "no": 40,
+          "date": "2026-10-19",
+          "day": "Monday",
+          "type": "work",
+          "title": "University Data Scraping & Dataset Consolidation",
+          "summary": "Melanjutkan pengumpulan data kampus Indonesia dengan fokus pada PTN dan perguruan tinggi kedinasan. Melakukan pengecekan dan konsolidasi data dari berbagai sumber sebagai persiapan pengembangan dan integrasi scraper.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan pengumpulan data kampus Indonesia dengan fokus pada PTN dan perguruan tinggi kedinasan.",
+            "Melakukan pengecekan dan konsolidasi data dari berbagai sumber sebagai persiapan pengembangan dan integrasi scraper."
+          ],
+          "tools": [
+            "Python",
+            "Data Consolidation"
+          ],
+          "output": "Progres dataset terstruktur dan hasil pengecekan kualitas untuk tahapan University Data Scraping & Dataset Consolidation.",
+          "learning": "Memahami pentingnya sentralisasi dan otomatisasi pipeline data agar seluruh tim developer selalu bekerja dengan dataset yang sinkron.",
+          "reflection": "Beralih dari proses manual ke otomatisasi satu perintah terasa sangat berdampak — bukan hanya untuk saya, tapi juga untuk kelancaran kerja seluruh tim developer.",
+          "images": [],
+          "slug": "2026-10-19",
+          "category": "Automation & Cloud"
+        },
+        {
+          "no": 39,
+          "date": "2026-10-20",
+          "day": "Tuesday",
+          "type": "work",
+          "title": "Unified Scraper Tools – Environment Setup",
+          "summary": "Memulai pengembangan Scraper Tools Edugates dengan menggabungkan kebutuhan library dari beberapa project scraping ke dalam satu environment Python. Melakukan penyusunan dependensi dan konfigurasi project agar berbagai scraper dapat berjalan dalam satu runtime tanpa konflik library.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Memulai pengembangan Scraper Tools Edugates dengan menggabungkan kebutuhan library dari beberapa project scraping ke dalam satu environment Python.",
+            "Melakukan penyusunan dependensi dan konfigurasi project agar berbagai scraper dapat berjalan dalam satu runtime tanpa konflik library."
+          ],
+          "tools": [
+            "Python",
+            "Scraper Tools EduGates"
+          ],
+          "output": "Satu environment Python terpadu dengan daftar dependensi bersih tanpa konflik untuk seluruh modul scraper.",
+          "learning": "Memperdalam praktik modularitas kode, manajemen konfigurasi, dan debugging sistematis agar scraper tahan terhadap perubahan struktur web.",
+          "reflection": "Menggabungkan scraper deterministik dengan pendekatan agentic memberi pengalaman engineering yang sangat relevan dengan perkembangan AI saat ini.",
+          "images": [],
+          "slug": "2026-10-20",
+          "category": "Scraper Engineering"
+        },
+        {
+          "no": 38,
+          "date": "2026-10-21",
+          "day": "Wednesday",
+          "type": "work",
+          "title": "Unified Configuration & Dependency Management",
+          "summary": "Melanjutkan pengembangan unified Python runtime dengan menyusun konfigurasi terpusat menggunakan Pydantic Settings dan file .env. Mengintegrasikan konfigurasi Firecrawl, API Edugates, logging, serta direktori penyimpanan agar dapat digunakan oleh seluruh komponen scraper.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan pengembangan unified Python runtime dengan menyusun konfigurasi terpusat menggunakan Pydantic Settings dan file .env.",
+            "Mengintegrasikan konfigurasi Firecrawl, API Edugates, logging, serta direktori penyimpanan agar dapat digunakan oleh seluruh komponen scraper."
+          ],
+          "tools": [
+            "Python",
+            "Pydantic Settings",
+            "Pydantic v2",
+            "Firecrawl MCP",
+            "dotenv (.env)",
+            "Scraper Tools EduGates"
+          ],
+          "output": "Modul konfigurasi terpusat berbasis Pydantic Settings dan `.env` untuk Firecrawl, API EduGates, dan logging.",
+          "learning": "Memperdalam praktik modularitas kode, manajemen konfigurasi, dan debugging sistematis agar scraper tahan terhadap perubahan struktur web.",
+          "reflection": "Menyatukan berbagai modul scraper ke dalam satu sistem terpadu terasa seperti merakit puzzle besar — ketika semuanya berjalan mulus, rasanya luar biasa lega.",
+          "images": [],
+          "slug": "2026-10-21",
+          "category": "Scraper Engineering"
+        },
+        {
+          "no": 37,
+          "date": "2026-10-22",
+          "day": "Thursday",
+          "type": "work",
+          "title": "Pydantic Schema & Data Validation Development",
+          "summary": "Mengembangkan struktur validasi data menggunakan Pydantic v2 untuk data kampus, biaya kuliah, dan kurikulum. Menyusun model data beserta aturan validasi agar hasil scraping memiliki format yang konsisten sebelum dikirimkan ke sistem utama Edugates.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Mengembangkan struktur validasi data menggunakan Pydantic v2 untuk data kampus, biaya kuliah, dan kurikulum.",
+            "Menyusun model data beserta aturan validasi agar hasil scraping memiliki format yang konsisten sebelum dikirimkan ke sistem utama Edugates."
+          ],
+          "tools": [
+            "Pydantic v2",
+            "Python",
+            "Scraper Tools EduGates"
+          ],
+          "output": "Skema validasi data Pydantic v2 untuk entitas kampus, biaya kuliah (UKT/IPI), dan kurikulum.",
+          "learning": "Memahami kekuatan Pydantic v2 dalam menjamin konsistensi tipe data dan validasi skema sebelum data masuk ke sistem produksi.",
+          "reflection": "Membangun arsitektur yang rapi dari awal (konfigurasi, validasi, hingga CLI) terbukti sangat menghemat waktu saat pengembangan berlanjut.",
+          "images": [],
+          "slug": "2026-10-22",
+          "category": "Scraper Engineering"
+        },
+        {
+          "no": 36,
+          "date": "2026-10-23",
+          "day": "Friday",
+          "type": "work",
+          "title": "Interactive Scraper CLI Development",
+          "summary": "Mengembangkan command-line interface (CLI) untuk mempermudah pengoperasian Scraper Tools Edugates. Mengimplementasikan sistem menu interaktif, pengaturan command, serta tampilan proses eksekusi menggunakan library Click, Questionary, dan Rich.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Mengembangkan command-line interface (CLI) untuk mempermudah pengoperasian Scraper Tools Edugates.",
+            "Mengimplementasikan sistem menu interaktif, pengaturan command, serta tampilan proses eksekusi menggunakan library Click, Questionary, dan Rich."
+          ],
+          "tools": [
+            "Click",
+            "Questionary",
+            "Rich",
+            "CLI",
+            "Python",
+            "Scraper Tools EduGates"
+          ],
+          "output": "Antarmuka CLI interaktif Scraper Tools EduGates lengkap dengan menu dan visualisasi progres (Click, Questionary, Rich).",
+          "learning": "Mempelajari perancangan pengalaman pengguna di terminal (CLI UX) yang intuitif menggunakan Click, Questionary, dan Rich.",
+          "reflection": "Debugging memang menguji kesabaran, tapi setiap kendala yang terpecahkan membuat sistem semakin tangguh dan pemahaman teknis saya makin matang.",
+          "images": [
+            "/static/images/docs/edugates-cli.png"
+          ],
+          "slug": "2026-10-23",
+          "category": "Scraper Engineering"
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "label": "Week 5",
+      "start_date": "2026-10-26",
+      "end_date": "2026-10-30",
+      "entries": [
+        {
+          "no": 35,
+          "date": "2026-10-26",
+          "day": "Monday",
+          "type": "work",
+          "title": "Curriculum Scraper Integration",
+          "summary": "Melakukan pemindahan dan penyesuaian komponen scraping kurikulum dari repository University-Scrapper ke dalam unified scraper project. Mengembangkan struktur base curriculum scraper dan menyesuaikan hasil ekstraksi agar sesuai dengan model data kurikulum yang telah dibuat menggunakan Pydantic.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melakukan pemindahan dan penyesuaian komponen scraping kurikulum dari repository University-Scrapper ke dalam unified scraper project.",
+            "Mengembangkan struktur base curriculum scraper dan menyesuaikan hasil ekstraksi agar sesuai dengan model data kurikulum yang telah dibuat menggunakan Pydantic."
+          ],
+          "tools": [
+            "Pydantic v2",
+            "Git Repository",
+            "Python",
+            "Scraper Tools EduGates"
+          ],
+          "output": "Base curriculum scraper terintegrasi ke unified project dan selaras dengan model validasi Pydantic.",
+          "learning": "Memperdalam praktik modularitas kode, manajemen konfigurasi, dan debugging sistematis agar scraper tahan terhadap perubahan struktur web.",
+          "reflection": "Menggabungkan scraper deterministik dengan pendekatan agentic memberi pengalaman engineering yang sangat relevan dengan perkembangan AI saat ini.",
+          "images": [],
+          "slug": "2026-10-26",
+          "category": "Scraper Engineering"
+        },
+        {
+          "no": 34,
+          "date": "2026-10-27",
+          "day": "Tuesday",
+          "type": "work",
+          "title": "PDF Tuition Data Parser Development",
+          "summary": "Mengembangkan parser untuk mengekstraksi informasi biaya pendidikan dari dokumen PDF resmi perguruan tinggi, khususnya SK Rektor. Menggunakan pdfplumber untuk membaca tabel UKT dan IPI serta melakukan normalisasi nominal biaya agar dapat diolah menjadi data terstruktur.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Mengembangkan parser untuk mengekstraksi informasi biaya pendidikan dari dokumen PDF resmi perguruan tinggi, khususnya SK Rektor.",
+            "Menggunakan pdfplumber untuk membaca tabel UKT dan IPI serta melakukan normalisasi nominal biaya agar dapat diolah menjadi data terstruktur."
+          ],
+          "tools": [
+            "pdfplumber",
+            "PDF Parsing",
+            "Python",
+            "Scraper Tools EduGates"
+          ],
+          "output": "Parser PDF berbasis pdfplumber untuk mengekstrak dan menormalisasi tabel UKT & IPI dari SK Rektor.",
+          "learning": "Mengenal teknik ekstraksi tabel kompleks dari dokumen PDF resmi (SK Rektor) serta strategi normalisasi nominal biaya.",
+          "reflection": "Menyatukan berbagai modul scraper ke dalam satu sistem terpadu terasa seperti merakit puzzle besar — ketika semuanya berjalan mulus, rasanya luar biasa lega.",
+          "images": [],
+          "slug": "2026-10-27",
+          "category": "Scraper Engineering"
+        },
+        {
+          "no": 33,
+          "date": "2026-10-28",
+          "day": "Wednesday",
+          "type": "work",
+          "title": "Agentic Scraping & Firecrawl Integration",
+          "summary": "Mengembangkan modul agentic scraping dengan mengintegrasikan OpenCode dan Firecrawl MCP. Melakukan eksplorasi mekanisme pemetaan website, crawling halaman, serta ekstraksi informasi terstruktur untuk membantu menemukan halaman kurikulum dan biaya pendidikan yang sulit diakses melalui scraper biasa.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Mengembangkan modul agentic scraping dengan mengintegrasikan OpenCode dan Firecrawl MCP.",
+            "Melakukan eksplorasi mekanisme pemetaan website, crawling halaman.",
+            "Ekstraksi informasi terstruktur untuk membantu menemukan halaman kurikulum dan biaya pendidikan yang sulit diakses melalui scraper biasa."
+          ],
+          "tools": [
+            "Firecrawl MCP",
+            "OpenCode",
+            "Python",
+            "Scraper Tools EduGates"
+          ],
+          "output": "Modul agentic scraping terintegrasi OpenCode & Firecrawl MCP untuk pemetaan dan ekstraksi halaman kompleks.",
+          "learning": "Memahami pola hybrid scraping: menggabungkan kecepatan scraper deterministik dengan fleksibilitas agentic fallback (Firecrawl MCP).",
+          "reflection": "Membangun arsitektur yang rapi dari awal (konfigurasi, validasi, hingga CLI) terbukti sangat menghemat waktu saat pengembangan berlanjut.",
+          "images": [],
+          "slug": "2026-10-28",
+          "category": "Scraper Engineering"
+        },
+        {
+          "no": 32,
+          "date": "2026-10-29",
+          "day": "Thursday",
+          "type": "work",
+          "title": "Agentic Fallback Mechanism Development",
+          "summary": "Mengembangkan mekanisme fallback pada proses scraping agar sistem dapat menggunakan pendekatan agentic ketika metode scraping deterministik mengalami kegagalan. Menyusun penanganan error, pencatatan alasan kegagalan, serta validasi hasil ekstraksi menggunakan model Pydantic yang sama.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Mengembangkan mekanisme fallback pada proses scraping agar sistem dapat menggunakan pendekatan agentic ketika metode scraping deterministik mengalami kegagalan.",
+            "Menyusun penanganan error, pencatatan alasan kegagalan, serta validasi hasil ekstraksi menggunakan model Pydantic yang sama."
+          ],
+          "tools": [
+            "Pydantic v2",
+            "Python",
+            "Scraper Tools EduGates"
+          ],
+          "output": "Mekanisme agentic fallback dengan logging kegagalan dan validasi Pydantic saat scraper deterministik gagal.",
+          "learning": "Memahami pola hybrid scraping: menggabungkan kecepatan scraper deterministik dengan fleksibilitas agentic fallback (Firecrawl MCP).",
+          "reflection": "Debugging memang menguji kesabaran, tapi setiap kendala yang terpecahkan membuat sistem semakin tangguh dan pemahaman teknis saya makin matang.",
+          "images": [],
+          "slug": "2026-10-29",
+          "category": "Scraper Engineering"
+        },
+        {
+          "no": 31,
+          "date": "2026-10-30",
+          "day": "Friday",
+          "type": "work",
+          "title": "Scraper Tools Integration & Testing",
+          "summary": "Melanjutkan integrasi komponen Scraper Tools Edugates, mulai dari konfigurasi environment, validasi data, CLI, curriculum parser, PDF parser, hingga Firecrawl agent. Melakukan pengujian terhadap masing-masing komponen untuk memastikan seluruh modul dapat bekerja dalam satu project.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan integrasi komponen Scraper Tools Edugates, mulai dari konfigurasi environment, validasi data, CLI, curriculum parser, PDF parser, hingga Firecrawl agent.",
+            "Melakukan pengujian terhadap masing-masing komponen untuk memastikan seluruh modul dapat bekerja dalam satu project."
+          ],
+          "tools": [
+            "Firecrawl MCP",
+            "CLI",
+            "PDF Parsing",
+            "Python",
+            "Scraper Tools EduGates",
+            "Debugging & Testing"
+          ],
+          "output": "Pembaruan dan hasil pengujian integrasi pada Scraper Tools Integration & Testing agar berjalan stabil dalam satu alur kerja.",
+          "learning": "Memperdalam praktik modularitas kode, manajemen konfigurasi, dan debugging sistematis agar scraper tahan terhadap perubahan struktur web.",
+          "reflection": "Menggabungkan scraper deterministik dengan pendekatan agentic memberi pengalaman engineering yang sangat relevan dengan perkembangan AI saat ini.",
+          "images": [
+            "/static/images/docs/edugates-cli.png"
+          ],
+          "slug": "2026-10-30",
+          "category": "Scraper Engineering"
+        }
+      ]
+    }
+  ]
+}

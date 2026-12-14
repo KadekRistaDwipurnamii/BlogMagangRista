@@ -1,0 +1,563 @@
+{
+  "month": "November",
+  "year": 2026,
+  "weeks": [
+    {
+      "week": 1,
+      "label": "Week 1",
+      "start_date": "2026-11-02",
+      "end_date": "2026-11-06",
+      "entries": [
+        {
+          "no": 30,
+          "date": "2026-11-02",
+          "day": "Monday",
+          "type": "work",
+          "title": "University Academic & Spatial Data Scraping",
+          "summary": "Memperluas cakupan scraping data perguruan tinggi dengan menambahkan informasi civitas akademik serta informasi spasial kampus berupa koordinat latitude dan longitude. Mengeksplorasi sumber data dan menyesuaikan proses ekstraksi agar informasi tambahan dapat disimpan secara terstruktur.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Memperluas cakupan scraping data perguruan tinggi dengan menambahkan informasi civitas akademik.",
+            "Informasi spasial kampus berupa koordinat latitude dan longitude.",
+            "Mengeksplorasi sumber data dan menyesuaikan proses ekstraksi agar informasi tambahan dapat disimpan secara terstruktur."
+          ],
+          "tools": [
+            "Spatial / Geo Coordinates",
+            "Spatial Coordinates",
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset",
+            "Academic & Tuition Data"
+          ],
+          "output": "Perluasan dataset kampus dengan data civitas akademik dan koordinat geografis (latitude & longitude).",
+          "learning": "Memahami cara memperkaya dimensi data kampus (spasial dan visual) agar informasi pada platform semakin bernilai bagi pengguna.",
+          "reflection": "Validasi ulang terasa memakan waktu, tetapi jauh lebih baik menemukan ketidakkonsistenan di awal daripada saat data sudah dipakai di sistem.",
+          "images": [],
+          "slug": "2026-11-02",
+          "category": "Data Scraping & Validation"
+        },
+        {
+          "no": 29,
+          "date": "2026-11-03",
+          "day": "Tuesday",
+          "type": "work",
+          "title": "University Gallery & Additional Data Scraping",
+          "summary": "Melanjutkan pengembangan cakupan data kampus dengan mengumpulkan gambar dan informasi galeri masing-masing perguruan tinggi. Melakukan eksplorasi website resmi kampus untuk memperoleh aset visual yang dapat digunakan sebagai pelengkap informasi pada platform Edugates.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan pengembangan cakupan data kampus dengan mengumpulkan gambar dan informasi galeri masing-masing perguruan tinggi.",
+            "Melakukan eksplorasi website resmi kampus untuk memperoleh aset visual yang dapat digunakan sebagai pelengkap informasi pada platform Edugates."
+          ],
+          "tools": [
+            "Spatial / Geo Coordinates",
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset",
+            "Media Asset Extraction"
+          ],
+          "output": "Kumpulan aset gambar dan informasi galeri resmi perguruan tinggi sebagai pelengkap visual EduGates.",
+          "learning": "Memahami cara memperkaya dimensi data kampus (spasial dan visual) agar informasi pada platform semakin bernilai bagi pengguna.",
+          "reflection": "Proses pengumpulan dan perapian data ini mengajarkan saya pentingnya konsistensi skema dan disiplin dokumentasi hasil ekstraksi.",
+          "images": [],
+          "slug": "2026-11-03",
+          "category": "Data Scraping & Validation"
+        },
+        {
+          "no": 28,
+          "date": "2026-11-04",
+          "day": "Wednesday",
+          "type": "work",
+          "title": "Scraper Tools Improvement & University Data Collection",
+          "summary": "Melanjutkan perbaikan dan pengembangan Scraper Tools Edugates sekaligus melakukan scraping data perguruan tinggi di Indonesia. Memperluas cakupan pengumpulan data yang ditargetkan mencapai sekitar 4.000 data kampus, termasuk informasi institusi, program studi, civitas akademik, lokasi geografis, dan galeri kampus.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan perbaikan dan pengembangan Scraper Tools Edugates sekaligus melakukan scraping data perguruan tinggi di Indonesia.",
+            "Memperluas cakupan pengumpulan data yang ditargetkan mencapai sekitar 4.000 data kampus, termasuk informasi institusi, program studi, civitas akademik, lokasi geografis, dan galeri kampus."
+          ],
+          "tools": [
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset",
+            "Media Asset Extraction"
+          ],
+          "output": "Perbaikan bug dan peningkatan keandalan komponen pada tahapan Scraper Tools Improvement & University Data Collection.",
+          "learning": "Mengasah ketelitian eksplorasi struktur DOM website pendidikan yang beragam dan menjaga konsistensi validasi hasil scraping.",
+          "reflection": "Setiap website kampus punya struktur yang unik — tantangannya justru melatih kesabaran dan ketelitian saya dalam mengekstrak data bersih.",
+          "images": [],
+          "slug": "2026-11-04",
+          "category": "Data Scraping & Validation"
+        },
+        {
+          "no": 27,
+          "date": "2026-11-05",
+          "day": "Thursday",
+          "type": "work",
+          "title": "Scraper Tools Development & University Data Scraping",
+          "summary": "Melanjutkan pengembangan dan pengujian Scraper Tools Edugates serta proses pengumpulan data perguruan tinggi Indonesia. Melakukan penyesuaian pada komponen scraper dan mengecek hasil ekstraksi berbagai jenis informasi kampus untuk memastikan data dapat dikumpulkan secara terstruktur dan terintegrasi.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan pengembangan dan pengujian Scraper Tools Edugates serta proses pengumpulan data perguruan tinggi Indonesia.",
+            "Melakukan penyesuaian pada komponen scraper dan mengecek hasil ekstraksi berbagai jenis informasi kampus untuk memastikan data dapat dikumpulkan secara terstruktur dan terintegrasi."
+          ],
+          "tools": [
+            "Python",
+            "Scraper Tools EduGates"
+          ],
+          "output": "Progres dataset terstruktur dan hasil pengecekan kualitas untuk tahapan Scraper Tools Development & University Data Scraping.",
+          "learning": "Memperdalam praktik modularitas kode, manajemen konfigurasi, dan debugging sistematis agar scraper tahan terhadap perubahan struktur web.",
+          "reflection": "Menyatukan berbagai modul scraper ke dalam satu sistem terpadu terasa seperti merakit puzzle besar — ketika semuanya berjalan mulus, rasanya luar biasa lega.",
+          "images": [],
+          "slug": "2026-11-05",
+          "category": "Scraper Engineering"
+        },
+        {
+          "no": 26,
+          "date": "2026-11-06",
+          "day": "Friday",
+          "type": "work",
+          "title": "Scraper Tools Development & University Data Collection",
+          "summary": "Melanjutkan pengembangan dan penyempurnaan Scraper Tools Edugates dengan melakukan pengecekan terhadap komponen scraper yang telah diintegrasikan. Secara bersamaan, melanjutkan proses scraping data perguruan tinggi Indonesia, termasuk informasi institusi, program studi, civitas akademik, lokasi geografis, dan galeri kampus.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan pengembangan dan penyempurnaan Scraper Tools Edugates dengan melakukan pengecekan terhadap komponen scraper yang telah diintegrasikan.",
+            "Melanjutkan proses scraping data perguruan tinggi Indonesia, termasuk informasi institusi, program studi, civitas akademik, lokasi geografis, dan galeri kampus."
+          ],
+          "tools": [
+            "Python",
+            "Scraper Tools EduGates"
+          ],
+          "output": "Progres dataset terstruktur dan hasil pengecekan kualitas untuk tahapan Scraper Tools Development & University Data Collection.",
+          "learning": "Memperdalam praktik modularitas kode, manajemen konfigurasi, dan debugging sistematis agar scraper tahan terhadap perubahan struktur web.",
+          "reflection": "Membangun arsitektur yang rapi dari awal (konfigurasi, validasi, hingga CLI) terbukti sangat menghemat waktu saat pengembangan berlanjut.",
+          "images": [],
+          "slug": "2026-11-06",
+          "category": "Scraper Engineering"
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "label": "Week 2",
+      "start_date": "2026-11-09",
+      "end_date": "2026-11-13",
+      "entries": [
+        {
+          "no": 25,
+          "date": "2026-11-09",
+          "day": "Monday",
+          "type": "work",
+          "title": "Unified Scraper Improvement & Campus Data Scraping",
+          "summary": "Melanjutkan pengembangan unified scraper dengan melakukan penyesuaian dan pengujian pada proses ekstraksi data. Melanjutkan pengumpulan data perguruan tinggi Indonesia dari berbagai sumber serta melakukan pengecekan terhadap kelengkapan dan konsistensi hasil scraping.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan pengembangan unified scraper dengan melakukan penyesuaian dan pengujian pada proses ekstraksi data.",
+            "Melanjutkan pengumpulan data perguruan tinggi Indonesia dari berbagai sumber serta melakukan pengecekan terhadap kelengkapan dan konsistensi hasil scraping."
+          ],
+          "tools": [
+            "Python",
+            "Scraper Tools EduGates"
+          ],
+          "output": "Pembaruan dan hasil pengujian integrasi pada Unified Scraper Improvement & Campus Data Scraping agar berjalan stabil dalam satu alur kerja.",
+          "learning": "Memperdalam praktik modularitas kode, manajemen konfigurasi, dan debugging sistematis agar scraper tahan terhadap perubahan struktur web.",
+          "reflection": "Debugging memang menguji kesabaran, tapi setiap kendala yang terpecahkan membuat sistem semakin tangguh dan pemahaman teknis saya makin matang.",
+          "images": [],
+          "slug": "2026-11-09",
+          "category": "Scraper Engineering"
+        },
+        {
+          "no": 24,
+          "date": "2026-11-10",
+          "day": "Tuesday",
+          "type": "work",
+          "title": "Scraper Tools Testing & University Data Processing",
+          "summary": "Melanjutkan pengembangan dan pengujian Scraper Tools Edugates agar berbagai proses scraping dapat dijalankan melalui satu sistem terintegrasi. Selain itu, melanjutkan scraping dan pengolahan data kampus Indonesia dengan memperluas cakupan informasi serta melakukan validasi terhadap data yang berhasil dikumpulkan.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan pengembangan dan pengujian Scraper Tools Edugates agar berbagai proses scraping dapat dijalankan melalui satu sistem terintegrasi.",
+            "Melanjutkan scraping dan pengolahan data kampus Indonesia dengan memperluas cakupan informasi.",
+            "Melakukan validasi terhadap data yang berhasil dikumpulkan."
+          ],
+          "tools": [
+            "Python",
+            "Scraper Tools EduGates",
+            "Debugging & Testing"
+          ],
+          "output": "Progres dataset terstruktur dan hasil pengecekan kualitas untuk tahapan Scraper Tools Testing & University Data Processing.",
+          "learning": "Memperdalam praktik modularitas kode, manajemen konfigurasi, dan debugging sistematis agar scraper tahan terhadap perubahan struktur web.",
+          "reflection": "Menggabungkan scraper deterministik dengan pendekatan agentic memberi pengalaman engineering yang sangat relevan dengan perkembangan AI saat ini.",
+          "images": [],
+          "slug": "2026-11-10",
+          "category": "Scraper Engineering"
+        },
+        {
+          "no": 23,
+          "date": "2026-11-11",
+          "day": "Wednesday",
+          "type": "work",
+          "title": "Scraper Tools Testing & Debugging",
+          "summary": "Melanjutkan proses pengecekan dan perbaikan Scraper Tools Edugates. Melakukan pengujian terhadap komponen scraper yang telah dikembangkan, mengidentifikasi kendala pada proses eksekusi, serta melakukan penyesuaian untuk meningkatkan kestabilan sistem.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan proses pengecekan dan perbaikan Scraper Tools Edugates.",
+            "Melakukan pengujian terhadap komponen scraper yang telah dikembangkan, mengidentifikasi kendala pada proses eksekusi.",
+            "Melakukan penyesuaian untuk meningkatkan kestabilan sistem."
+          ],
+          "tools": [
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset"
+          ],
+          "output": "Perbaikan bug dan peningkatan keandalan komponen pada tahapan Scraper Tools Testing & Debugging.",
+          "learning": "Mengasah ketelitian eksplorasi struktur DOM website pendidikan yang beragam dan menjaga konsistensi validasi hasil scraping.",
+          "reflection": "Melihat dataset pendidikan semakin lengkap hari demi hari memberi rasa puas tersendiri karena data inilah yang akan membantu banyak calon mahasiswa.",
+          "images": [],
+          "slug": "2026-11-11",
+          "category": "Data Scraping & Validation"
+        },
+        {
+          "no": 22,
+          "date": "2026-11-12",
+          "day": "Thursday",
+          "type": "work",
+          "title": "Unified Scraper Improvement",
+          "summary": "Melakukan perbaikan dan penyempurnaan struktur unified scraper agar berbagai modul scraping dapat berjalan secara lebih konsisten. Melakukan pengecekan dependensi, konfigurasi, serta alur eksekusi antar komponen dalam satu project.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melakukan perbaikan dan penyempurnaan struktur unified scraper agar berbagai modul scraping dapat berjalan secara lebih konsisten.",
+            "Melakukan pengecekan dependensi, konfigurasi, serta alur eksekusi antar komponen dalam satu project."
+          ],
+          "tools": [
+            "Python",
+            "Scraper Tools EduGates"
+          ],
+          "output": "Pembaruan dan hasil pengujian integrasi pada Unified Scraper Improvement agar berjalan stabil dalam satu alur kerja.",
+          "learning": "Memperdalam praktik modularitas kode, manajemen konfigurasi, dan debugging sistematis agar scraper tahan terhadap perubahan struktur web.",
+          "reflection": "Menyatukan berbagai modul scraper ke dalam satu sistem terpadu terasa seperti merakit puzzle besar — ketika semuanya berjalan mulus, rasanya luar biasa lega.",
+          "images": [],
+          "slug": "2026-11-12",
+          "category": "Scraper Engineering"
+        },
+        {
+          "no": 21,
+          "date": "2026-11-13",
+          "day": "Friday",
+          "type": "work",
+          "title": "Scraper Tools Integration & Validation",
+          "summary": "Melanjutkan integrasi dan validasi komponen Scraper Tools Edugates. Melakukan pengujian terhadap fungsi-fungsi yang telah diperbaiki serta memastikan proses ekstraksi dan pengolahan data berjalan sesuai dengan struktur yang direncanakan.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan integrasi dan validasi komponen Scraper Tools Edugates.",
+            "Melakukan pengujian terhadap fungsi-fungsi yang telah diperbaiki.",
+            "Memastikan proses ekstraksi dan pengolahan data berjalan sesuai dengan struktur yang direncanakan."
+          ],
+          "tools": [
+            "Python",
+            "Scraper Tools EduGates"
+          ],
+          "output": "Pembaruan dan hasil pengujian integrasi pada Scraper Tools Integration & Validation agar berjalan stabil dalam satu alur kerja.",
+          "learning": "Memperdalam praktik modularitas kode, manajemen konfigurasi, dan debugging sistematis agar scraper tahan terhadap perubahan struktur web.",
+          "reflection": "Membangun arsitektur yang rapi dari awal (konfigurasi, validasi, hingga CLI) terbukti sangat menghemat waktu saat pengembangan berlanjut.",
+          "images": [],
+          "slug": "2026-11-13",
+          "category": "Scraper Engineering"
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "label": "Week 3",
+      "start_date": "2026-11-16",
+      "end_date": "2026-11-20",
+      "entries": [
+        {
+          "no": 20,
+          "date": "2026-11-16",
+          "day": "Monday",
+          "type": "work",
+          "title": "Data Consolidation Schema Development",
+          "summary": "Memulai pengembangan skema baru untuk proses konsolidasi data hasil scraping. Mengidentifikasi proses konsolidasi yang sebelumnya masih dilakukan secara manual dan merancang alur agar data dapat dikirim serta disimpan secara terpusat melalui satu proses otomatis.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Memulai pengembangan skema baru untuk proses konsolidasi data hasil scraping.",
+            "Mengidentifikasi proses konsolidasi yang sebelumnya masih dilakukan secara manual dan merancang alur agar data dapat dikirim.",
+            "Disimpan secara terpusat melalui satu proses otomatis."
+          ],
+          "tools": [
+            "Python",
+            "Data Consolidation"
+          ],
+          "output": "Rancangan skema otomatisasi konsolidasi data scraping dari proses manual menuju penyimpanan terpusat.",
+          "learning": "Memahami pentingnya sentralisasi dan otomatisasi pipeline data agar seluruh tim developer selalu bekerja dengan dataset yang sinkron.",
+          "reflection": "Menganalisis penggunaan resource dan kelayakan VPS melatih saya berpikir layaknya engineer yang memikirkan keberlanjutan sistem hingga tahap deployment.",
+          "images": [],
+          "slug": "2026-11-16",
+          "category": "Automation & Cloud"
+        },
+        {
+          "no": 19,
+          "date": "2026-11-17",
+          "day": "Tuesday",
+          "type": "work",
+          "title": "Centralized Data Storage & Workflow Development",
+          "summary": "Melanjutkan pengembangan alur pengiriman dan penyimpanan data hasil konsolidasi ke tempat penyimpanan terpusat. Mengeksplorasi mekanisme penyimpanan berbasis cloud atau repository agar data tidak hanya tersimpan secara lokal dan dapat diakses oleh anggota tim developer.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan pengembangan alur pengiriman dan penyimpanan data hasil konsolidasi ke tempat penyimpanan terpusat.",
+            "Mengeksplorasi mekanisme penyimpanan berbasis cloud atau repository agar data tidak hanya tersimpan secara lokal dan dapat diakses oleh anggota tim developer."
+          ],
+          "tools": [
+            "Cloud Storage / Repo",
+            "Git Repository",
+            "Python",
+            "Data Consolidation"
+          ],
+          "output": "Desain alur penyimpanan terpusat berbasis cloud/repository agar dataset dapat diakses lintas developer.",
+          "learning": "Memahami pentingnya sentralisasi dan otomatisasi pipeline data agar seluruh tim developer selalu bekerja dengan dataset yang sinkron.",
+          "reflection": "Melihat skema bulk scraping berbasis PDDikti mulai terbentuk membuat target ribuan kampus terasa jauh lebih realistis untuk dicapai.",
+          "images": [],
+          "slug": "2026-11-17",
+          "category": "Automation & Cloud"
+        },
+        {
+          "no": 18,
+          "date": "2026-11-19",
+          "day": "Thursday",
+          "type": "work",
+          "title": "Data Consolidation Automation & Deployment Evaluation",
+          "summary": "Menyelesaikan pengembangan alur otomatisasi konsolidasi data agar proses pengiriman dan penyimpanan dapat dilakukan melalui satu perintah. Melakukan pengujian akses data terpusat untuk mendukung kebutuhan kolaborasi developer serta menyelesaikan evaluasi penggunaan resource dan kelayakan deployment pada VPS.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Menyelesaikan pengembangan alur otomatisasi konsolidasi data agar proses pengiriman dan penyimpanan dapat dilakukan melalui satu perintah.",
+            "Melakukan pengujian akses data terpusat untuk mendukung kebutuhan kolaborasi developer.",
+            "Menyelesaikan evaluasi penggunaan resource dan kelayakan deployment pada VPS."
+          ],
+          "tools": [
+            "VPS / Resource Monitor",
+            "Python",
+            "Data Consolidation"
+          ],
+          "output": "Alur satu perintah (single-command) konsolidasi data ke penyimpanan terpusat dan laporan evaluasi VPS.",
+          "learning": "Belajar mengukur bottleneck CPU, memori, dan storage sebagai dasar teknis pengambilan keputusan deployment di VPS.",
+          "reflection": "Beralih dari proses manual ke otomatisasi satu perintah terasa sangat berdampak — bukan hanya untuk saya, tapi juga untuk kelancaran kerja seluruh tim developer.",
+          "images": [],
+          "slug": "2026-11-19",
+          "category": "Automation & Cloud"
+        },
+        {
+          "no": 17,
+          "date": "2026-11-20",
+          "day": "Friday",
+          "type": "work",
+          "title": "Resource Usage Analysis & Deployment Feasibility",
+          "summary": "Melakukan analisis penggunaan resource dari proses scraping dan konsolidasi data, termasuk kebutuhan CPU, memori, dan penyimpanan. Mengevaluasi kelayakan sistem untuk dijalankan pada Virtual Private Server (VPS) serta mempertimbangkan kebutuhan resource untuk proses deployment.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melakukan analisis penggunaan resource dari proses scraping dan konsolidasi data, termasuk kebutuhan CPU, memori, dan penyimpanan.",
+            "Mengevaluasi kelayakan sistem untuk dijalankan pada Virtual Private Server (VPS) serta mempertimbangkan kebutuhan resource untuk proses deployment."
+          ],
+          "tools": [
+            "VPS / Resource Monitor",
+            "Python",
+            "Data Consolidation"
+          ],
+          "output": "Pemetaan pola permasalahan dan daftar insight utama pengguna dari transkrip wawancara mahasiswa baru.",
+          "learning": "Belajar mengukur bottleneck CPU, memori, dan storage sebagai dasar teknis pengambilan keputusan deployment di VPS.",
+          "reflection": "Menganalisis penggunaan resource dan kelayakan VPS melatih saya berpikir layaknya engineer yang memikirkan keberlanjutan sistem hingga tahap deployment.",
+          "images": [],
+          "slug": "2026-11-20",
+          "category": "Automation & Cloud"
+        },
+        {
+          "no": 16,
+          "date": "2026-11-20",
+          "day": "Friday",
+          "type": "work",
+          "title": "Bulk University Scraping Automation",
+          "summary": "Memulai pengembangan skema baru untuk menjalankan proses scraping banyak perguruan tinggi sekaligus menggunakan satu perintah. Memanfaatkan database PDDikti yang telah tersedia di dalam folder project sebagai sumber daftar kampus, sehingga proses scraping dapat dilakukan secara massal tanpa perlu menjalankan scraper untuk setiap kampus secara manual.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Memulai pengembangan skema baru untuk menjalankan proses scraping banyak perguruan tinggi sekaligus menggunakan satu perintah.",
+            "Memanfaatkan database PDDikti yang telah tersedia di dalam folder project sebagai sumber daftar kampus, sehingga proses scraping dapat dilakukan secara massal tanpa perlu menjalankan scraper untuk setiap kampus secara manual."
+          ],
+          "tools": [
+            "Database PDDikti",
+            "Python",
+            "Data Consolidation",
+            "Scraper Tools EduGates"
+          ],
+          "output": "Skema eksekusi bulk scraping otomatis berbasis database PDDikti untuk memproses banyak kampus dalam satu perintah.",
+          "learning": "Belajar merancang orkestrasi scraping berskala ribuan entitas secara terstruktur menggunakan acuan database PDDikti.",
+          "reflection": "Melihat skema bulk scraping berbasis PDDikti mulai terbentuk membuat target ribuan kampus terasa jauh lebih realistis untuk dicapai.",
+          "images": [
+            "/static/images/docs/edugates-cli.png"
+          ],
+          "slug": "2026-11-20-2",
+          "category": "Automation & Cloud"
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "label": "Week 4",
+      "start_date": "2026-11-23",
+      "end_date": "2026-11-27",
+      "entries": [
+        {
+          "no": 15,
+          "date": "2026-11-23",
+          "day": "Monday",
+          "type": "work",
+          "title": "Pengembangan Bulk University Scraping dan Evaluasi Alur Scraping",
+          "summary": "Melanjutkan pengembangan proses bulk scraping data perguruan tinggi dengan memanfaatkan database PDDikti yang telah tersedia. Selain itu, mempelajari alur kerja scraping untuk memahami tahapan yang paling efektif dalam proses pengumpulan data.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan pengembangan proses bulk scraping data perguruan tinggi dengan memanfaatkan database PDDikti yang telah tersedia.",
+            "Mempelajari alur kerja scraping untuk memahami tahapan yang paling efektif dalam proses pengumpulan data."
+          ],
+          "tools": [
+            "Database PDDikti",
+            "Python",
+            "Data Consolidation",
+            "Scraper Tools EduGates"
+          ],
+          "output": "Skema eksekusi bulk scraping otomatis berbasis database PDDikti untuk memproses banyak kampus dalam satu perintah.",
+          "learning": "Belajar merancang orkestrasi scraping berskala ribuan entitas secara terstruktur menggunakan acuan database PDDikti.",
+          "reflection": "Beralih dari proses manual ke otomatisasi satu perintah terasa sangat berdampak — bukan hanya untuk saya, tapi juga untuk kelancaran kerja seluruh tim developer.",
+          "images": [],
+          "slug": "2026-11-23",
+          "category": "Automation & Cloud"
+        },
+        {
+          "no": 14,
+          "date": "2026-11-24",
+          "day": "Tuesday",
+          "type": "work",
+          "title": "University Scraping dan Perbaikan Scraper Tools",
+          "summary": "Melanjutkan proses scraping data perguruan tinggi serta melakukan pemeriksaan dan perbaikan terhadap beberapa bug atau kekurangan pada Scraper Tools agar proses pengambilan data dapat berjalan lebih optimal.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan proses scraping data perguruan tinggi.",
+            "Melakukan pemeriksaan dan perbaikan terhadap beberapa bug atau kekurangan pada Scraper Tools agar proses pengambilan data dapat berjalan lebih optimal."
+          ],
+          "tools": [
+            "Python",
+            "Web Scraping",
+            "JSON / Dataset"
+          ],
+          "output": "Perbaikan bug dan peningkatan keandalan komponen pada tahapan University Scraping dan Perbaikan Scraper Tools.",
+          "learning": "Mengasah ketelitian eksplorasi struktur DOM website pendidikan yang beragam dan menjaga konsistensi validasi hasil scraping.",
+          "reflection": "Validasi ulang terasa memakan waktu, tetapi jauh lebih baik menemukan ketidakkonsistenan di awal daripada saat data sudah dipakai di sistem.",
+          "images": [],
+          "slug": "2026-11-24",
+          "category": "Data Scraping & Validation"
+        },
+        {
+          "no": 13,
+          "date": "2026-11-25",
+          "day": "Wednesday",
+          "type": "work",
+          "title": "Evaluasi Workflow Scraping dan Pengumpulan Data Soal",
+          "summary": "Mengevaluasi alur scraping yang digunakan untuk memperoleh data perguruan tinggi. Di samping itu, mulai mengumpulkan contoh soal UTBK/SNBT dan soal tingkat SMA yang tersedia secara publik sebagai bahan pengujian fitur ExamGates.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Mengevaluasi alur scraping yang digunakan untuk memperoleh data perguruan tinggi.",
+            "Mulai mengumpulkan contoh soal UTBK/SNBT dan soal tingkat SMA yang tersedia secara publik sebagai bahan pengujian fitur ExamGates."
+          ],
+          "tools": [
+            "ExamGates",
+            "Bank Soal UTBK/SNBT",
+            "QA Testing"
+          ],
+          "output": "Progres dataset terstruktur dan hasil pengecekan kualitas untuk tahapan Evaluasi Workflow Scraping dan Pengumpulan Data Soal.",
+          "learning": "Belajar memvalidasi alur fungsional fitur ujian/kuis dari sudut pandang pengguna akhir sekaligus memastikan kualitas data soal.",
+          "reflection": "Terlibat langsung dalam persiapan soal dan pengujian ExamGates memberi pengalaman baru melihat produk dari kacamata pengguna dan QA tester.",
+          "images": [],
+          "slug": "2026-11-25",
+          "category": "ExamGates & QA Testing"
+        },
+        {
+          "no": 12,
+          "date": "2026-11-26",
+          "day": "Thursday",
+          "type": "work",
+          "title": "Perbaikan Scraper Tools dan Collecting Soal UTBK/SNBT",
+          "summary": "Melanjutkan scraping data perguruan tinggi sambil melakukan pengecekan dan perbaikan pada Scraper Tools. Mengumpulkan berbagai contoh soal UTBK/SNBT dari sumber publik untuk dijadikan bahan uji coba fitur kuis pada ExamGates.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan scraping data perguruan tinggi sambil melakukan pengecekan dan perbaikan pada Scraper Tools.",
+            "Mengumpulkan berbagai contoh soal UTBK/SNBT dari sumber publik untuk dijadikan bahan uji coba fitur kuis pada ExamGates."
+          ],
+          "tools": [
+            "ExamGates",
+            "Bank Soal UTBK/SNBT",
+            "QA Testing",
+            "Python",
+            "Scraper Tools"
+          ],
+          "output": "Perbaikan bug dan peningkatan keandalan komponen pada tahapan Perbaikan Scraper Tools dan Collecting Soal UTBK/SNBT.",
+          "learning": "Belajar memvalidasi alur fungsional fitur ujian/kuis dari sudut pandang pengguna akhir sekaligus memastikan kualitas data soal.",
+          "reflection": "Mengecek kesiapan fitur satu per satu menjelang production membuat saya makin menghargai detail kecil yang menentukan kenyamanan pengguna.",
+          "images": [],
+          "slug": "2026-11-26",
+          "category": "ExamGates & QA Testing"
+        },
+        {
+          "no": 11,
+          "date": "2026-11-27",
+          "day": "Friday",
+          "type": "work",
+          "title": "Pengumpulan dan Kategorisasi Contoh Soal ExamGates",
+          "summary": "Melanjutkan pengumpulan contoh soal UTBK/SNBT serta soal tingkat SMA/TKA. Mengelompokkan soal berdasarkan materi atau kategori agar lebih mudah digunakan dalam proses seleksi dan pengujian fitur ExamGates.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melanjutkan pengumpulan contoh soal UTBK/SNBT serta soal tingkat SMA/TKA.",
+            "Mengelompokkan soal berdasarkan materi atau kategori agar lebih mudah digunakan dalam proses seleksi dan pengujian fitur ExamGates."
+          ],
+          "tools": [
+            "ExamGates",
+            "Bank Soal UTBK/SNBT",
+            "QA Testing"
+          ],
+          "output": "Bank contoh soal UTBK/SNBT dan SMA/TKA yang telah dikelompokkan rapi berdasarkan materi dan kategori.",
+          "learning": "Belajar memvalidasi alur fungsional fitur ujian/kuis dari sudut pandang pengguna akhir sekaligus memastikan kualitas data soal.",
+          "reflection": "Menyaksikan fitur EduGates dan CBT diuji bersama tim developer menjelang production menjadi penutup fase yang sangat berkesan dalam perjalanan magang ini.",
+          "images": [],
+          "slug": "2026-11-27",
+          "category": "ExamGates & QA Testing"
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "label": "Week 5",
+      "start_date": "2026-11-30",
+      "end_date": "2026-11-30",
+      "entries": [
+        {
+          "no": 10,
+          "date": "2026-11-30",
+          "day": "Monday",
+          "type": "work",
+          "title": "Seleksi Contoh Soal untuk Pengujian ExamGates",
+          "summary": "Melakukan peninjauan terhadap kumpulan soal yang telah diperoleh dari sumber publik. Memilih beberapa soal yang sesuai untuk dijadikan sampel pengujian, dengan mempertimbangkan kesesuaian materi dan format soal untuk fitur kuis ExamGates.",
+          "location": "Interlace Studies Bali",
+          "activities": [
+            "Melakukan peninjauan terhadap kumpulan soal yang telah diperoleh dari sumber publik.",
+            "Memilih beberapa soal yang sesuai untuk dijadikan sampel pengujian, dengan mempertimbangkan kesesuaian materi dan format soal untuk fitur kuis ExamGates."
+          ],
+          "tools": [
+            "ExamGates",
+            "Bank Soal UTBK/SNBT",
+            "QA Testing"
+          ],
+          "output": "Daftar soal terpilih yang lolos kurasi kesesuaian materi dan format untuk pengujian fitur kuis ExamGates.",
+          "learning": "Belajar memvalidasi alur fungsional fitur ujian/kuis dari sudut pandang pengguna akhir sekaligus memastikan kualitas data soal.",
+          "reflection": "Terlibat langsung dalam persiapan soal dan pengujian ExamGates memberi pengalaman baru melihat produk dari kacamata pengguna dan QA tester.",
+          "images": [],
+          "slug": "2026-11-30",
+          "category": "ExamGates & QA Testing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+﻿{% extends "base.html" %}
+
+{% block title %}{{ month_name }} – Week {{ week.week }} — RISTA Journal{% endblock %}
+{% block meta_desc %}Week {{ week.week }} of {{ month_name }} 2026 internship journal.{% endblock %}
+
+{% block content %}
+<div class="container-sm">
+
+  <!-- Breadcrumb -->
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a>
+    <span class="sep">/</span>
+    <a href="/journal/{{ month_key }}">{{ month_name }} {{ data.year }}</a>
+    <span class="sep">/</span>
+    <span class="current">Week {{ week.week }}</span>
+  </nav>
+
+  <!-- Page Header -->
+  <div class="page-header fade-up">
+    <p style="font-size:.8125rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:.75rem;">
+      <i data-lucide="calendar-days" style="width:13px;height:13px;display:inline;vertical-align:middle;margin-right:4px;"></i>
+      {{ month_name }} {{ data.year }}
+    </p>
+    <h1 class="page-title">Week {{ week.week }}</h1>
+    <p class="page-subtitle">{{ format_date_range(week.start_date, week.end_date) }}</p>
+    <div class="month-stats">
+      <div class="stat-item">
+        <div class="stat-value">{{ week.entries | length }}</div>
+        <div class="stat-label">Entries</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Vertical Timeline -->
+  {% if week.entries %}
+  <div class="week-timeline">
+    {% for entry in week.entries %}
+    <div class="timeline-entry fade-up fade-up-delay-{{ loop.index }}">
+      <div class="timeline-entry-dot {{ entry.type }}"></div>
+      <div class="timeline-entry-card {{ entry.type }}">
+        <div class="entry-meta">
+          <span class="entry-day">{{ entry.day }}</span>
+          <span class="entry-date-badge">{{ entry.date }}</span>
+          {% if entry.type == 'dayoff' %}
+          <span class="entry-type-badge badge-dayoff">Day Off</span>
+          {% endif %}
+        </div>
+        <h2 class="entry-title">{{ entry.title }}</h2>
+        {% if entry.summary %}
+        <p class="entry-summary">{{ entry.summary }}</p>
+        {% endif %}
+        <a href="/journal/{{ month_key }}/{{ entry.slug or entry.date }}" class="entry-link">
+          View Details
+          <i data-lucide="arrow-right" style="width:14px;height:14px;"></i>
+        </a>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+
+  {% else %}
+  <div class="empty-state fade-up">
+    <div class="empty-state-icon">
+      <i data-lucide="file-text" style="width:28px;height:28px;"></i>
+    </div>
+    <h2 class="empty-state-title">No Entries Yet</h2>
+    <p class="empty-state-text">This week has no journal entries.</p>
+  </div>
+  {% endif %}
+
+  <!-- Navigation -->
+  <div style="padding:2rem 0;border-top:1px solid var(--border);margin-top:1rem;">
+    <a href="/journal/{{ month_key }}" class="btn btn-outline">
+      <i data-lucide="arrow-left" style="width:16px;height:16px;"></i>
+      Back to {{ month_name }}
+    </a>
+  </div>
+
+</div><!-- /.container-sm -->
+{% endblock %}

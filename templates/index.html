@@ -1,0 +1,425 @@
+{% extends "base.html" %}
+
+{% block title %}RISTA — My Internship Journey 2026{% endblock %}
+{% block meta_desc %}Personal internship journal and documentation gallery of Kadek Rista Dwi Purnami at Interlace Studies Bali, August–December 2026.{% endblock %}
+
+{% block content %}
+
+<!-- ===================================================
+     HERO SECTION
+     =================================================== -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid-pattern"></div>
+
+  <div class="hero-content">
+
+    <!-- Left: Editorial Intro & Stats -->
+    <div>
+      <div class="hero-label fade-up">
+        <span class="pulse-dot"></span>
+        Internship Journal &middot; Interlace Studies Bali
+      </div>
+
+      <h1 class="hero-title fade-up fade-up-delay-1">
+        My <em>Internship</em><br>Journey 2026
+      </h1>
+
+      <p class="hero-subtitle fade-up fade-up-delay-2">
+        Catatan perjalanan magang selama 5 bulan membangun ekosistem <strong>EduGates</strong> — mulai dari user research, pengembangan <em>Unified Scraper CLI</em>, hingga pengujian CBT &amp; kesiapan production.
+      </p>
+
+      <p class="hero-date fade-up fade-up-delay-2">
+        <i data-lucide="calendar" style="width:15px;height:15px;"></i>
+        03 August &mdash; 31 December 2026
+      </p>
+
+      <div class="hero-actions fade-up fade-up-delay-3">
+        <a href="#journey" class="btn btn-primary">
+          <i data-lucide="compass" style="width:16px;height:16px;"></i>
+          Explore Journal
+        </a>
+        <a href="#documentation" class="btn btn-outline">
+          <i data-lucide="camera" style="width:16px;height:16px;"></i>
+          View Gallery
+        </a>
+        {% if latest_entry %}
+        <a href="/journal/{{ latest_entry.month_key }}/{{ latest_entry.slug or latest_entry.date }}" class="btn btn-outline">
+          <i data-lucide="zap" style="width:15px;height:15px;color:var(--cyan);"></i>
+          Latest Entry
+        </a>
+        {% endif %}
+      </div>
+
+      <!-- Quick Stats Strip -->
+      <div class="hero-stats fade-up fade-up-delay-4">
+        <div class="hero-stat-pill">
+          <div class="hero-stat-num">{{ stats.total_entries }}</div>
+          <div class="hero-stat-label">Entries</div>
+        </div>
+        <div class="hero-stat-pill">
+          <div class="hero-stat-num">{{ stats.total_weeks }}</div>
+          <div class="hero-stat-label">Weeks</div>
+        </div>
+        <div class="hero-stat-pill">
+          <div class="hero-stat-num">{{ stats.active_months }}</div>
+          <div class="hero-stat-label">Months</div>
+        </div>
+        <div class="hero-stat-pill">
+          <div class="hero-stat-num">{{ stats.total_photos }}</div>
+          <div class="hero-stat-label">Moments</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Glassmorphic Timeline Panel -->
+    <div class="fade-up fade-up-delay-3">
+      <div class="hero-timeline">
+        <div class="hero-timeline-header">
+          <p class="hero-timeline-title">
+            <i data-lucide="map-pin" style="width:13px;height:13px;color:var(--cyan);"></i>
+            Internship Progress
+          </p>
+          <span class="hero-timeline-chip">Live &middot; {{ stats.total_entries }} Logs</span>
+        </div>
+
+        <div class="timeline-months">
+          {% for m in months %}
+          <div class="timeline-month-item">
+            <div class="timeline-connector">
+              <div class="timeline-dot {{ m.timeline_status }}"></div>
+              {% if not loop.last %}
+              <div class="timeline-line"></div>
+              {% endif %}
+            </div>
+            <div class="timeline-month-info">
+              {% if m.has_data %}
+              <div class="timeline-month-row">
+                <a href="/journal/{{ m.key }}" class="timeline-month-name">{{ m.name }} {{ m.year }}</a>
+                {% if m.timeline_status == 'completed' %}
+                <span class="timeline-badge badge-completed">
+                  <i data-lucide="check-circle" style="width:11px;height:11px;"></i>
+                  Completed
+                </span>
+                {% else %}
+                <span class="timeline-badge badge-current">
+                  <i data-lucide="activity" style="width:11px;height:11px;"></i>
+                  In Progress
+                </span>
+                {% endif %}
+              </div>
+              <p class="timeline-month-meta">{{ m.date_range }} &middot; {{ m.count }} entr{{ "y" if m.count == 1 else "ies" }}</p>
+              {% else %}
+              <div class="timeline-month-row">
+                <span class="timeline-month-name upcoming">{{ m.name }} {{ m.year }}</span>
+                <span class="timeline-badge badge-upcoming">{{ m.status_label }}</span>
+              </div>
+              <p class="timeline-month-meta">{{ m.date_range }}</p>
+              {% endif %}
+            </div>
+          </div>
+          {% endfor %}
+        </div><!-- /.timeline-months -->
+      </div><!-- /.hero-timeline -->
+    </div>
+
+  </div><!-- /.hero-content -->
+</section>
+
+
+<!-- ===================================================
+     HIGHLIGHTS & TECH STACK SECTION
+     =================================================== -->
+<section class="highlights-section" id="highlights">
+  <div class="container">
+    <div class="fade-up">
+      <p class="section-label">
+        <i data-lucide="sparkles" style="width:14px;height:14px;"></i>
+        Key Milestones
+      </p>
+      <h2 class="section-title">What I Built &amp; Explored</h2>
+      <p class="section-desc">
+        Empat pilar utama kontribusi selama magang di Interlace Studies Bali — memadukan riset pengguna, rekayasa data &amp; otomatisasi scraper, hingga pengujian kualitas produk.
+      </p>
+    </div>
+
+    <div class="highlights-grid">
+      {% for item in highlights %}
+      <div class="highlight-card fade-up fade-up-delay-{{ loop.index }}">
+        <div class="highlight-top">
+          <div class="highlight-icon {{ item.accent }}">
+            <i data-lucide="{{ item.icon }}" style="width:20px;height:20px;"></i>
+          </div>
+          <span class="highlight-tag">{{ item.tag }}</span>
+        </div>
+        <h3 class="highlight-title">{{ item.title }}</h3>
+        <p class="highlight-desc">{{ item.desc }}</p>
+        <div class="highlight-metric">
+          <i data-lucide="arrow-up-right" style="width:13px;height:13px;"></i>
+          {{ item.metric }}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+
+    <!-- Tech Stack Strip -->
+    <div class="tech-strip fade-up">
+      <span class="tech-strip-label">
+        <i data-lucide="cpu" style="width:13px;height:13px;display:inline;vertical-align:middle;margin-right:4px;color:var(--cyan);"></i>
+        Stack &amp; Skills
+      </span>
+      <div class="tech-pills">
+        {% for tech in tech_stack %}
+        <span class="tech-pill">{{ tech }}</span>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================================================
+     DOCUMENTATION GALLERY SECTION
+     =================================================== -->
+<section class="gallery-section" id="documentation">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div>
+        <p class="section-label">
+          <i data-lucide="camera" style="width:14px;height:14px;"></i>
+          Documentation Gallery
+        </p>
+        <h2 class="section-title">Captured Moments at Interlace</h2>
+        <p class="section-desc">
+          Dokumentasi kegiatan onboarding, daily stand-up, bimbingan dosen pembimbing, monev LPMPP Undiksha, kebersamaan tim IT, hingga antarmuka EduGates Scraper CLI. Klik foto untuk memperbesar.
+        </p>
+      </div>
+
+      <!-- Category Filters -->
+      <div class="gallery-filters" role="tablist" aria-label="Filter dokumentasi">
+        <button class="filter-btn active" data-filter="all" type="button">
+          All ({{ gallery | length }})
+        </button>
+        <button class="filter-btn" data-filter="team" type="button">
+          Team &amp; Culture
+        </button>
+        <button class="filter-btn" data-filter="academic" type="button">
+          Academic &amp; Monev
+        </button>
+        <button class="filter-btn" data-filter="technical" type="button">
+          Technical Build
+        </button>
+      </div>
+    </div>
+
+    <div class="gallery-grid" id="gallery-grid">
+      {% for photo in gallery %}
+      <article
+        class="gallery-card {% if photo.featured %}featured{% endif %} fade-up"
+        data-category="{{ photo.category }}"
+        data-id="{{ photo.id }}"
+        data-src="{{ photo.image }}"
+        data-title="{{ photo.title }}"
+        data-caption="{{ photo.caption }}"
+        tabindex="0"
+        role="button"
+        aria-label="Lihat foto {{ photo.title }}"
+      >
+        <div class="gallery-media">
+          <img src="{{ photo.image }}" alt="{{ photo.title }}" loading="lazy">
+          <div class="gallery-media-overlay"></div>
+          <div class="gallery-top-badges">
+            <span class="gallery-num">#{{ photo.num }}</span>
+            <span class="gallery-cat-pill {{ photo.category }}">{{ photo.category_label }}</span>
+          </div>
+          <div class="gallery-zoom-hint" aria-hidden="true">
+            <i data-lucide="maximize-2" style="width:15px;height:15px;"></i>
+          </div>
+        </div>
+        <div class="gallery-body">
+          <h3 class="gallery-title">{{ photo.title }}</h3>
+          <p class="gallery-caption">{{ photo.caption }}</p>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================================================
+     JOURNEY / MONTHS OVERVIEW SECTION
+     =================================================== -->
+<section class="journey-section" id="journey">
+  <div class="container">
+    <div class="fade-up">
+      <p class="section-label">
+        <i data-lucide="layers" style="width:14px;height:14px;"></i>
+        My Journal
+      </p>
+      <h2 class="section-title">Five Months of Learning</h2>
+      <p class="section-desc">
+        Jelajahi catatan harian magang berdasarkan bulan dan minggu — dari hari pertama onboarding di Agustus hingga persiapan production EduGates di Desember.
+      </p>
+    </div>
+
+    <div class="months-grid">
+      {% for m in months %}
+      {% if m.has_data %}
+      <a href="/journal/{{ m.key }}" class="month-card has-data {% if m.timeline_status == 'current' %}is-current{% endif %} fade-up fade-up-delay-{{ loop.index }}">
+        <p class="month-card-name">{{ m.name }}</p>
+        <p class="month-card-year">{{ m.year }} &middot; {{ m.date_range }}</p>
+        <p class="month-card-count">{{ m.count }}</p>
+        <p class="month-card-entries">Journal Entr{{ "y" if m.count == 1 else "ies" }}</p>
+        {% if m.timeline_status == 'current' %}
+        <span class="month-card-status badge-current">
+          <i data-lucide="activity" style="width:11px;height:11px;"></i>
+          In Progress
+        </span>
+        {% else %}
+        <span class="month-card-status badge-completed">
+          <i data-lucide="check" style="width:11px;height:11px;"></i>
+          Completed
+        </span>
+        {% endif %}
+      </a>
+      {% else %}
+      <div class="month-card no-data fade-up fade-up-delay-{{ loop.index }}">
+        <p class="month-card-name">{{ m.name }}</p>
+        <p class="month-card-year">{{ m.year }}</p>
+        <p class="month-card-count">—</p>
+        <p class="month-card-entries">Coming Soon</p>
+        <span class="month-card-status badge-upcoming">
+          <i data-lucide="clock" style="width:11px;height:11px;"></i>
+          Upcoming
+        </span>
+      </div>
+      {% endif %}
+      {% endfor %}
+    </div>
+
+    <!-- Recent Entries Preview -->
+    {% if recent_entries %}
+    <div class="recent-wrap fade-up">
+      <div class="recent-header">
+        <h3 class="recent-heading">
+          <i data-lucide="clock" style="width:18px;height:18px;color:var(--cyan);"></i>
+          Latest Journal Logs
+        </h3>
+        <a href="/journal/december" style="font-size:.85rem;font-weight:600;color:var(--accent-hover);display:inline-flex;align-items:center;gap:.35rem;">
+          View December Logs
+          <i data-lucide="arrow-right" style="width:14px;height:14px;"></i>
+        </a>
+      </div>
+      <div class="recent-grid">
+        {% for entry in recent_entries %}
+        <a href="/journal/{{ entry.month_key }}/{{ entry.slug or entry.date }}" class="recent-card">
+          <div class="recent-date">
+            <i data-lucide="calendar" style="width:12px;height:12px;"></i>
+            {{ entry.day }}, {{ entry.date }}
+          </div>
+          <h4 class="recent-title">{{ entry.title }}</h4>
+          <p class="recent-summary">{{ entry.summary }}</p>
+          <span class="recent-more">
+            Read Entry
+            <i data-lucide="arrow-right" style="width:13px;height:13px;"></i>
+          </span>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+
+<!-- ===================================================
+     ABOUT SECTION
+     =================================================== -->
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="fade-up">
+      <p class="section-label">
+        <i data-lucide="user" style="width:14px;height:14px;"></i>
+        About My Internship
+      </p>
+      <h2 class="section-title">Who I Am &amp; Where I Am</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="fade-up fade-up-delay-1">
+        <p class="about-desc">
+          Jurnal ini mendokumentasikan perjalanan magang saya dari <strong>Agustus hingga Desember 2026</strong>.
+          Setiap minggu saya mencatat apa yang dipelajari, fitur yang dibangun, tantangan teknis yang dipecahkan, serta kolaborasi bersama tim developer.
+        </p>
+        <p class="about-desc" style="margin-top:1.15rem;">
+          Saya menjalani magang di <strong>Interlace Studies Bali</strong> dan berkontribusi pada proyek
+          <strong>EduGates</strong> — platform pendidikan yang membantu siswa dan calon mahasiswa di Indonesia
+          menemukan informasi perguruan tinggi, program studi, kurikulum, biaya kuliah, beasiswa, hingga latihan CBT di <strong>ExamGates</strong>.
+        </p>
+
+        <blockquote class="about-quote">
+          “Every scraper built, every bug debugged, and every stand-up shared turned five months of internship into a milestone I’ll always be proud of.”
+        </blockquote>
+      </div>
+
+      <div class="fade-up fade-up-delay-2">
+        <div class="about-card">
+          <div class="about-item">
+            <span class="about-item-label">Name</span>
+            <span class="about-item-value">{{ about.name }}</span>
+          </div>
+          <div class="about-item">
+            <span class="about-item-label">Role</span>
+            <span class="about-item-value" style="color:var(--cyan);">{{ about.role }}</span>
+          </div>
+          <div class="about-item">
+            <span class="about-item-label">University</span>
+            <span class="about-item-value">{{ about.university }}</span>
+          </div>
+          <div class="about-item">
+            <span class="about-item-label">Study Program</span>
+            <span class="about-item-value">{{ about.program }}</span>
+          </div>
+          <div class="about-item">
+            <span class="about-item-label">Internship Organization</span>
+            <span class="about-item-value">{{ about.organization }}</span>
+          </div>
+          <div class="about-item">
+            <span class="about-item-label">Period</span>
+            <span class="about-item-value">{{ about.start }} &mdash; {{ about.end }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================================================
+     LIGHTBOX MODAL FOR DOCUMENTATION GALLERY
+     =================================================== -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+  <button class="lightbox-close" id="lightbox-close" aria-label="Close preview" type="button">
+    <i data-lucide="x" style="width:20px;height:20px;"></i>
+  </button>
+  <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous photo" type="button">
+    <i data-lucide="chevron-left" style="width:22px;height:22px;"></i>
+  </button>
+  <button class="lightbox-next" id="lightbox-next" aria-label="Next photo" type="button">
+    <i data-lucide="chevron-right" style="width:22px;height:22px;"></i>
+  </button>
+
+  <div class="lightbox-inner">
+    <div class="lightbox-img-wrap">
+      <img id="lightbox-img" src="" alt="">
+    </div>
+    <div class="lightbox-meta">
+      <h3 class="lightbox-title" id="lightbox-title"></h3>
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+      <p class="lightbox-counter" id="lightbox-counter"></p>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
